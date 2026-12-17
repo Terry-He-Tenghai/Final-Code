@@ -1,0 +1,19 @@
+#modebar,#plugs,#picks,#signalGrid{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+#modebar{margin:6px 0 18px}#modebar button{border:1px solid #a7bdb7;border-radius:9px;color:#33534b;text-align:left;background:white;font-size:17px;font-weight:650;padding:12px 16px}
+#modebar button[aria-pressed=true]{background:#185951;color:white;border-color:#185951}
+#modebar small{display:block;font-weight:400;font-size:13px;margin-top:3px;opacity:.94}
+#routing{border-radius:10px;background:white;border:1px solid #c6d9d3;padding:18px;margin-top:16px}
+#plugs{grid-template-columns:repeat(4,minmax(0,1fr))}#plugs label{font-weight:600}
+#picks{grid-template-columns:repeat(8,minmax(0,1fr))}
+#picks label{flex-direction:row;align-items:center;justify-content:center;cursor:pointer;min-height:44px;border:1px solid #abc6be;border-radius:6px;font-weight:550;font-size:14px}
+#picks input{width:16px;height:16px;margin:0;accent-color:#105c52}
+#picks label:has(:checked){background:#e4f5ef;border-color:#167064;color:#12584f}
+#tools{display:flex;gap:8px}#tools button{background:#e9f1ef;color:#1b574e;padding:6px 13px;font-size:14px}
+.routebar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:5px}
+#choice{font-weight:600;padding-top:15px;color:#176157;overflow-wrap:anywhere}
+#choice.err{color:#9f461a}#plugs select[aria-invalid=true]{border-color:#b75b3c;background:#fff6ef}
+#signalGrid{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+#signalGrid div{padding:14px;background:white;border-radius:8px;border:1px solid #d5e3df}#signalGrid p{margin:4px 0;font-size:14px}#signalGrid canvas{width:100%}
+#server{margin:0 0 5px}#page4 main>details{color:#526a66;font-size:14px;margin:0 0 10px}#map4{margin-bottom:0}#lastSession{align-self:center}
+@media(max-width:850px){#picks{grid-template-columns:repeat(4,minmax(0,1fr))}#plugs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:500px){#modebar button{font-size:15px;padding:9px}#modebar small{font-size:12px}#picks{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#routing{padding:12px}}

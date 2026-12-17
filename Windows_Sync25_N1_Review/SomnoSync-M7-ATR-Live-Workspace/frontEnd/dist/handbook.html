@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SomnoSync — 完整中文操作手册</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:18px}body{margin:0;background:#edf3f6;color:#20394b;font:16px/1.85 "Microsoft YaHei","PingFang SC",system-ui,Arial,sans-serif}header{background:#12384c;color:white;padding:24px max(20px,calc((100vw - 1440px)/2))}header strong{font-size:24px}header p{margin:4px 0}.shell{display:grid;grid-template-columns:255px minmax(0,1fr);gap:28px;max-width:1440px;margin:auto;padding:26px 20px 60px}nav{position:sticky;top:18px;align-self:start;max-height:calc(100vh - 36px);overflow:auto}nav a{display:block;padding:6px;font-size:14px;line-height:1.6;text-decoration:none}main{background:white;border:1px solid #d5e1e8;border-radius:12px;padding:28px 36px;min-width:0}h1{font-size:30px;line-height:1.45}h2{font-size:23px;line-height:1.5;margin-top:42px;border-top:1px solid #d5e1e8;padding-top:20px}h3{font-size:18px}a{color:#1a6178}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f7;border:1px solid #dce7ed;border-radius:6px;padding:16px;font:14px/1.7 Consolas,"Microsoft YaHei",monospace}code{font:14px Consolas,"Microsoft YaHei",monospace;background:#f1f5f7;overflow-wrap:anywhere}table{width:100%;border-collapse:collapse;font-size:14px;margin:16px 0}th,td{border:1px solid #ccdbe3;padding:10px 12px;vertical-align:top;text-align:left;overflow-wrap:anywhere}th{background:#e5eef3}tr:nth-child(even){background:#f8fafb}li{margin-bottom:8px}.note{border-left:4px solid #1a6178;background:#f0f6f8;padding:12px 16px}@media(max-width:850px){.shell{display:block;padding:12px}nav{position:static;max-height:none;margin-bottom:18px}nav a{display:inline-block}main{padding:20px}table{display:block;overflow:auto}}@media print{body{background:white}header{background:white;color:black;padding:0}nav{display:none}.shell{display:block;padding:0}main{border:0;padding:0}h2{page-break-after:avoid}tr,pre{break-inside:avoid}a{color:black}}
+</style>
+</head>
+<body>
+<header><strong>SomnoSync 睡眠音乐系统</strong><p>完整中文操作手册 · 中文版更新：2026年11月21日</p><p>对应程序版本：somnosync-music-20261120 · 在2026年11月3日可运行版本上扩展</p></header>
+<div class="shell">
+<nav aria-label="手册目录"><b>操作目录</b>
+<a href="#scope">1. 系统功能与文件说明</a>
+<a href="#decisions">2. 已采用的方案与参数</a>
+<a href="#setup">3. 安装与启动</a>
+<a href="#wiring">4. 电极接线与通道编号</a>
+<a href="#max">5. 打开与检查Max工程</a>
+<a href="#bench">6. 不接电极的合成控制试听</a>
+<a href="#calibration">7. 标定与关灯计时</a>
+<a href="#atr">8. α/θ指标与平滑计算</a>
+<a href="#music">9. 音乐声部与分期映射</a>
+<a href="#conditions">10. 固定、假调制、实时条件</a>
+<a href="#gates">11. 伪迹门控与降级</a>
+<a href="#endpoint">12. 音乐状态与N2研究终点</a>
+<a href="#delta">13. N2后的可选Delta调制</a>
+<a href="#recording">14. 录制实际声音与音符日志</a>
+<a href="#exports">15. 停止、保存与导出</a>
+<a href="#analysis">16. 研究汇总与离线评价</a>
+<a href="#troubleshooting">17. 常见问题排查</a>
+<a href="#acceptance">18. 验收与验证范围</a>
+<a href="#developer">19. 开发文件与OSC协议</a>
+</nav>
+<main>
+<h1>从脑电采集到自适应睡眠音乐</h1>
+<p>按“连接设备 → 个体标定 → 标记关灯 → Max播放 → 停止保存 → 导出核查”的顺序操作。</p>
+<p class="note">本手册可离线打开。界面按钮、命令、文件名与参数名保留英文原名，旁边给出中文解释，便于与软件逐项对照。本次仅将指引改为中文，程序界面仍使用英文。</p>
+<section id="scope"><h2>1. 系统功能与文件说明</h2>
+<p>本工程在上一版EEG Online Experiment基础上增加了：个人α/θ标定、按睡眠状态变化的旋律、持续和声Pad、可选粉红噪声与低音声部、伪迹门控、独立保存的原始分期终点，以及手动关灯计时。原采集功能、五分类预训练模型文件、旧粉红噪声Max工程和旧界面均保留。</p>
+<p><strong>α/θ产生的是音乐控制量，尚不能作为经过临床验证的焦虑或嗜睡评分。</strong> 在线分期属于研究性输出；可选Delta模块也不代表已经验证的相位锁定或治疗效果。</p>
+<table><thead><tr><th>文件或文件夹</th><th>用途</th></tr></thead><tbody>
+<tr><td>START_HERE.html</td><td>工程入口说明；默认打开本中文手册。</td></tr>
+<tr><td>SomnoSync_完整中文操作手册_20261121.html</td><td>可单独发送、离线查看的完整中文手册。</td></tr>
+<tr><td>start_online.ps1 / start_online.command</td><td>Windows / macOS日常启动脚本。</td></tr>
+<tr><td>setup_online.ps1 / setup_online.command</td><td>首次安装Python 3.12在线运行环境，需要网络。</td></tr>
+<tr><td>max/somnosync_music.maxpat 与同目录.js</td><td>新版Max 8音乐工程；这两个文件应放在一起。</td></tr>
+<tr><td>max/sleep_protocol.maxpat</td><td>上一版粉红噪声接收工程，配合旧界面使用。</td></tr>
+<tr><td>frontEnd/somnosync / frontEnd/dist</td><td>新版网页源文件 / 可直接使用的网页文件。</td></tr>
+<tr><td>backEnd/sleep_protocol/somno.py</td><td>因果特征计算、标定、门控和研究终点逻辑。</td></tr>
+<tr><td>offline_sleep/models</td><td>沿用的模型权重与来源说明。</td></tr>
+<tr><td>tools/demo_somnosync.py</td><td>发送合成OSC控制供试听，不是受试者实验。</td></tr>
+<tr><td>tools/summarize_somnosync.py</td><td>汇总已保存的真实会话终点及删失信息。</td></tr>
+<tr><td>handover/VALIDATION_REPORT.json</td><td>工程检查结果及尚未验证的范围。</td></tr>
+</tbody></table>
+<p>将压缩包解压到新文件夹，保留此前的记录。不要覆盖旧数据，也不要把虚拟环境直接复制到另一台电脑。交付包不包含Python、Max、硬件驱动、虚拟环境或客户原始数据。</p>
+</section>
+<section id="decisions"><h2>2. 已采用的方案与参数</h2>
+<table><thead><tr><th>项目</th><th>当前实现</th></tr></thead><tbody>
+<tr><td>主要研究终点</td><td>手动标记关灯后，首次连续4个合格原始30秒N2片段的起点与关灯时间之差；另存首次原始N2潜伏期。</td></tr>
+<tr><td>个人基线</td><td>关灯前睁眼60秒＋闭眼120秒；声音静音。闭眼段有效覆盖至少70%（84秒）、至少30个有效窗口，且MAD不能近乎为零。</td></tr>
+<tr><td>旋律音域</td><td>W默认C4–A4；N1低一个八度。八度5作为明确可选项。</td></tr>
+<tr><td>Pad起伏</td><td>固定0.12 Hz的呼吸式包络，A_audio控制起伏深度；未测量真实呼吸，也不默认随脑电改变起伏频率。</td></tr>
+<tr><td>固定条件范围</td><td>默认pad_only；all_music是另一种实验设计，不能与pad_only混为同一对照。</td></tr>
+<tr><td>假调制来源</td><td>使用另一个参与者已保存的独立控制序列；不自动生成替代数据，也不用本人的序列。</td></tr>
+<tr><td>稳定N2之后</td><td>默认固定Pad；可明确启用Delta接管。</td></tr>
+<tr><td>通道需求</td><td>C3、C4、Fp1、Fp2、E1、E2这6路信号可占用8路设备中的6路。参考与BIAS为独立接点，不等于额外记录通道；CH7/CH8可空置。</td></tr>
+<tr><td>音乐可选项</td><td>低音声部已实现，默认关闭。固定的微弱早期反射模拟小空间；移动声像、任意和声与自适应呼吸频率不属于默认功能。</td></tr>
+</tbody></table>
+<p>这些数值是当前可配置的工程设置，不是通用医学阈值。若实验仅比较Pad控制来源，各次实验的混音、八度、门控阈值、N2后选项、导联、时长与校准音量应保持一致。</p>
+</section>
+<section id="setup"><h2>3. 安装与启动</h2>
+<p>需要Python 3.12及兼容的在线模型环境、支持的脑电板或LSL数据源、Max 8或兼容版本、耳机与核实后的接线。不需要外接MIDI设备、音色库、音频工作站或第三方Max插件。<strong>已有上一版可运行环境时，优先复用它。</strong></p>
+<h3>Windows：复用原环境</h3>
+<p>在新工程根目录打开PowerShell，把下面第一行路径换成原工程真实的Python路径：</p>
+<pre>$env:EEG_ONLINE_PYTHON = 'C:\path\to\previous-folder\.venv-online\Scripts\python.exe'
+powershell -NoProfile -ExecutionPolicy Bypass -File .\start_online.ps1</pre>
+<h3>macOS：复用原环境</h3>
+<pre>export EEG_ONLINE_PYTHON='/absolute/path/to/previous-folder/.venv-online/bin/python'
+bash start_online.command</pre>
+<p>启动后保留终端窗口，浏览器打开 <code>http://127.0.0.1:8010/</code>，检查显示的版本是否为 <code>somnosync-music-20261120</code>。</p>
+<h3>没有旧环境时：首次安装</h3>
+<pre># Windows
+powershell -NoProfile -ExecutionPolicy Bypass -File .\setup_online.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File .\start_online.ps1
+
+# macOS
+bash setup_online.command
+bash start_online.command</pre>
+<p>依赖版本锁定文件沿用上一版。首次安装需要网络及对应系统可用的安装包；本次工程测试没有重新完整安装全部固定版本的YASA运行环境。启动脚本会检查原模型环境。日常操作不需要Node、npm、pnpm或Vite。</p>
+<p>不要把 <code>adapters.py</code> 当作主程序单独打开运行。Python提供后台服务，浏览器用于控制，Max负责出声。旧界面保留在 <code>/legacy.html</code>；若首页仍是旧画面，检查是否仍有旧服务占用8010端口，再刷新。</p>
+</section>
+<section id="wiring"><h2>4. 电极接线与通道编号</h2>
+<p><strong>板卡输入索引从0开始；“EEG列号”是在所采EEG列表内的位置。两者不是同一种编号。</strong> 例如采集输入为0、2时，EEG列0对应物理CH1，EEG列1对应物理CH3。</p>
+<table><thead><tr><th>配置示例</th><th>采集输入</th><th>分期与门控列</th></tr></thead><tbody>
+<tr><td>原两路EEG配置</td><td>EEG输入0、2，即物理CH1、CH3；没有真实眼电电极时，不配置EOG。</td><td>主EEG列0＝CH1；额部门控留空。此配置不能声称已经排除眼电与额部伪迹。</td></tr>
+<tr><td>8路设备的6导联示例</td><td>EEG输入0、1、2、3分别实际接C3、C4、Fp1、Fp2；EOG输入4、5分别接E1、E2。</td><td>主EEG列0；额部列2、3。C4保存作备用，不自动与C3融合分期。</td></tr>
+<tr><td>16路设备的原眼电插口</td><td>EOG输入8、13，即物理CH9、CH14。</td><td>分类器使用选定EOG列0；新眼电门控检查双侧真实EOG。</td></tr>
+</tbody></table>
+<p>填写实际头皮位置与参考位置；CH1插口本身不代表C3或Fp1。参考和BIAS按设备说明接线。不要把同一物理输入同时当作EEG和EOG；额部门控专用列不能同时用作主分期EEG。</p>
+<p>开启 <strong>Require full gates</strong>（要求完整门控）后，必须有双侧真实EOG及两个独立额部列；否则允许明确标记的有限EEG模式。额部16–30 Hz只是一种非特异性高频伪迹代理，不能当作专门的下颏肌电或打鼾诊断。</p>
+</section>
+<section id="max"><h2>5. 打开与检查Max工程</h2>
+<ol>
+<li>打开 <code>max/somnosync_music.maxpat</code>，确保 <code>somnosync_music.js</code> 在同一目录。</li>
+<li>关闭旧接收工程；新旧工程均使用UDP 9000，不要同时打开两个接收端。</li>
+<li>在Max音频设置中选择实际耳机或声卡。初始主增益为零；完成音量检查前保持DSP关闭。</li>
+<li>每次新试听或新会话开始时点击 <strong>arm</strong>（重新允许输出）。急停和正常停止后需要明确重新arm。</li>
+<li>点击工程右下附近的 <code>ezdac~</code> 控件开启DSP；看不到时向下滚动。</li>
+<li>查看RX序号、音乐状态与电平表。收到OSC仅能说明接收到控制消息，不能证明耳机已经播放或音压正确。</li>
+</ol>
+<p>音频链路为：旋律＋三振荡器Pad＋粉红噪声＋可选低音 → 预留动态余量 → 分期低通 → 微弱早期反射 → 主增益与看门狗控制 → 限幅 → 双声道。两侧播放相同混音，不属于双耳节拍方案。数字增益上限或限幅不等于经过校准的耳边音压。</p>
+</section>
+<section id="bench"><h2>6. 不接电极的合成控制试听</h2>
+<p>先在Max点击arm，使用较低音量。用在线环境的Python执行：</p>
+<pre>python tools/demo_somnosync.py --stage W --a 0.8 --seconds 20
+python tools/demo_somnosync.py --stage N1 --a 0.2 --seconds 20
+python tools/demo_somnosync.py --stage N2 --a 0.0 --seconds 20</pre>
+<p>若终端里的 <code>python</code> 不是正确环境，请替换为所选Python可执行文件的完整路径。这些命令只发送合成控制：不采集EEG、不生成受试者会话，也不能作为真实睡眠结果。每次发送器序号重新开始时，先重新arm；Ctrl+C会发送急停和停止指令。</p>
+<p>预期W约每32秒16个音符；N1约每32秒6个音符，音域更低、力度更小、起音更慢；N2/N3/REM不触发新旋律音符。REM试听会在30秒内淡出总音量，因此应设置足够长的试听时间。</p>
+<p>可主动中断发送器检查看门狗：连续2秒未收到有效帧后，Max开始2秒淡出。点击本地 <strong>emergency</strong> 应立即归零并保持锁定；正常停止则进行5秒淡出。</p>
+</section>
+<section id="calibration"><h2>7. 标定与关灯计时</h2>
+<ol>
+<li>第一次实机采集检查时，先不勾选 <strong>Enable Max music output</strong>（允许Max音乐输出）。</li>
+<li>填写参与者编号、访视次数、分配顺序、真实电极与参考位置、板卡或LSL设置及核实后的通道表。可同时记录KSS、前一晚睡眠时长与实测音量。</li>
+<li>录制前选定条件、固定范围、N2后行为、八度及混音；研究各次访视保持应一致的参数一致。</li>
+<li>点击 <strong>Start calibration</strong>（开始标定）：睁眼60秒，再闭眼120秒。网页显示指引，不播放突发提示音。</li>
+<li>原始数据从标定开始即记录；关灯标记前音乐保持静音。</li>
+<li>到180秒，系统锁定个人基线；若质量不足，则明确进入固定安全降级。</li>
+<li>实际关灯时点击一次 <strong>Mark Lights out · t = 0</strong>（标记关灯、设定计时零点）。入睡潜伏期不包含此前标定时间。</li>
+</ol>
+<p>默认总记录时长2880秒，包含180秒标定；若标定结束立即关灯，关灯后约剩45分钟。延迟关灯会缩短剩余观察时间，系统会如实保存。需要重新标定时应结束并新建会话，不在同一会话中悄悄改变已锁定基线。</p>
+<p>耳机音量应采用适合耳机的声学测量方式校准。方案草稿中的 <strong>42±1 dBA</strong> 是需要实测确认的研究设置，程序不会自动达到该值。数字RMS、峰值dBFS与积分LUFS是不同量，不能把峰值写成“peak LUFS”；请记录真实测量方法。</p>
+</section>
+<section id="atr"><h2>8. α/θ指标与平滑计算</h2>
+<p>每2秒更新一次：使用最近4秒数据，并保留此前数据组成10秒因果滤波上下文，不使用未来采样点。采用单向四阶Butterworth滤波与Hann窗Welch功率谱估计；α为8–13 Hz，θ为4–8 Hz。</p>
+<pre>ATR = ln((P_alpha + 1e-6) / (P_theta + 1e-6))
+Z = (ATR - median_baseline_ATR) / max(1.4826*MAD_baseline_ATR, 0.15)
+A_eeg = logistic(Z)
+A_target = 0.85*A_eeg
+A_audio += (2/tau)*(A_target - A_audio)
+
+下降时 tau = 6秒；上升时 tau = 30秒
+默认每次两秒更新的最大变化量为0.10</pre>
+<p><code>P_alpha</code>、<code>P_theta</code> 是相应频段的积分功率；<code>ln</code> 是自然对数；MAD为相对中位数的绝对偏差的中位数。个人基线中位数映射到 <strong>A_eeg＝0.5</strong>，不是自动映射为0.8或1。这个量不是对所有人都单调变化的通用睡眠指标；程序也不会为促进入睡而人为修改模型概率。</p>
+<p>闭眼120秒需有效覆盖至少84秒、至少30个有效窗口，且MAD不能近乎为零。个人Delta尺度为 <code>clip(2.5 × 1.4826 × MAD_delta, 15, 100) µV</code>。标定失败时使用明确的固定安全输出和50 µV尺度，不伪造个人参数。基线锁定与降级原因均写入审计日志。</p>
+</section>
+<section id="music"><h2>9. 音乐声部与分期映射</h2>
+<table><thead><tr><th>音乐状态</th><th>旋律</th><th>Pad与频谱</th></tr></thead><tbody>
+<tr><td>W：清醒</td><td>C五声音阶C-D-E-G-A，60 BPM固定网格，约每2秒一个音符，默认C4–A4；力度65，起音30 ms。</td><td>110/220/330 Hz持续Pad；包络为 <code>0.75 + 0.20 A_audio sin(2π·0.12·t)</code>；低通目标2500 Hz。</td></tr>
+<tr><td>N1</td><td>移除三级装饰音，每32秒6个音符；降低一个八度，力度35，起音250 ms。</td><td>呼吸式起伏深度跟随实际应用的控制量；低通目标1200 Hz。</td></tr>
+<tr><td>N2 / N3</td><td>不触发新旋律音符，已有声部逐渐淡出。</td><td>低通目标分别600 / 400 Hz；默认固定Pad，可另外启用Delta接管。</td></tr>
+<tr><td>REM</td><td>不触发新旋律及低音音符。</td><td>音乐状态确认REM后，总输出在30秒内降至零。</td></tr>
+</tbody></table>
+<p>截止频率采用30秒指数时间常数平滑，因此切换后不会立即跳到目标，也不保证30秒恰好完全到达。主增益、旋律及控制量均有平滑；实际应用的控制量在6秒时间尺度内接近目标。急停立即静音。</p>
+<p>低音默认关闭。启用后，W阶段根据应用控制量是否达到0.5，在每2秒两个音与每2秒一个音之间变化；N1采用慢模式，较深阶段不触发新低音。粉红噪声在此方案中保持固定声部音量，仍受分期滤波和总安全增益影响。Pad只是听觉上的呼吸式起伏，不代表真实呼吸反馈。</p>
+</section>
+<section id="conditions"><h2>10. 固定、假调制与实时条件</h2>
+<table><thead><tr><th>条件</th><th>Pad控制来源</th><th>其他逻辑</th></tr></thead><tbody>
+<tr><td>Fixed / pad_only：固定Pad</td><td>A_audio目标为0，无额外呼吸深度调制。</td><td>该参与者的睡眠状态仍控制编配与滤波。</td></tr>
+<tr><td>Sham：假调制</td><td>另一参与者已保存的有效A_audio轨迹，按其关灯零点对齐。</td><td>当前参与者仍决定编配、伪迹门控与终点。</td></tr>
+<tr><td>Real-Time：实时</td><td>当前参与者经个体标定和平滑的因果ATR控制量。</td><td>编配、阈值、音量及终点计算保持一致。</td></tr>
+<tr><td>Fixed / all_music：可选整体固定</td><td>无呼吸深度调制，同时固定W编配；REM安全逻辑仍保留。</td><td>改变了实验对照关系，不能与pad_only合并分析。</td></tr>
+</tbody></table>
+<p>Sham需提供32字符的已保存SomnoSync会话ID，且来自另一参与者，至少含30行有效的关灯后特征；来源长度还应覆盖计划实验。来源耗尽或中断超过10秒时转为固定安全音频，不生成随机或伪造的替代序列。</p>
+<p>招募前明确A/B/C与条件的对应关系。访视与顺序字段只是记录信息，不会自动完成随机分配。若只比较Pad控制来源，N2后的Delta选项、混音、声学剂量、导联等必须一致；<strong>建议保持可选低音关闭</strong>，因为其节奏同样受控制量影响，启用后会多改变一个声音成分。代码本身不能证明实验已实现盲法或具有疗效。</p>
+</section>
+<section id="gates"><h2>11. 伪迹门控与安全降级</h2>
+<table><thead><tr><th>检测对象</th><th>默认工程规则</th><th>处理</th></tr></thead><tbody>
+<tr><td>主EEG</td><td>滤波后方差&lt;0.5 µV²、峰峰值&gt;500 µV、饱和，或连续上下文缺失。</td><td>拒绝当前音乐控制更新，保留原始数据。</td></tr>
+<tr><td>双侧真实EOG</td><td>任一眼滤波后峰峰值&gt;150 µV、数据过期或不完整；另检查持续平直与饱和。</td><td>拒绝当前控制窗口。</td></tr>
+<tr><td>已配置的额部导联</td><td>16–30 Hz RMS&gt;30 µV；另检查持续平直与饱和。</td><td>拒绝更新并使音乐状态的W投票无效；不能当作专门肌电。</td></tr>
+<tr><td>伪迹不足10秒</td><td>A_audio计算值冻结。</td><td>实际呼吸起伏深度逐渐回到固定中点。</td></tr>
+<tr><td>至少10秒无有效特征、分期或数据流过期、标定失败</td><td>脑电控制来源不可用。</td><td>旋律与低音淡出，保留固定Pad/噪声；安全比例默认是主增益上限的25%。</td></tr>
+<tr><td>Max连续2秒无有效控制帧</td><td>本地看门狗触发。</td><td>2秒淡出。</td></tr>
+<tr><td>急停</td><td>浏览器急停或Max本地emergency。</td><td>Python保存并终止会话；Max立即归零且锁定，不等待分期确认。</td></tr>
+</tbody></table>
+<p>阈值需要结合真实导联核验；缺少EOG或额部通道时，不能显示成已完成相应监测。门控改变声音控制，不改写原始模型标签。网络急停消息不保证即时到达，Max本地急停不依赖HTTP网络。</p>
+</section>
+<section id="endpoint"><h2>12. 音乐状态与N2研究终点</h2>
+<p>沿用模型对已完成的30秒片段给出W/N1/N2/N3/REM五分类，至少约需60秒上下文。模型权重与在线历史近似方法保持原样，尚未在本交付中重新验证临床分期准确性。</p>
+<p><strong>音乐状态：</strong>连续两个干净的新状态片段才切换；返回W需连续三个干净W片段。伪迹使当前音乐投票无效，额部否决会重置返回W的计数。网页轮询不额外增加投票。</p>
+<pre>稳定N2潜伏期 =
+首次连续4个合格原始N2片段的起点 - 手动标记的关灯时间</pre>
+<p>这4个30秒片段均须从关灯后开始。中间出现N3、其他阶段、模型不可用或时间缺口，都会中断“连续N2”。系统同时另存首次原始N2潜伏期。音乐状态确认与额部否决不会替换研究终点使用的原始分期，也不会人为移动终点时间。要验证这个模型推导的终点，仍需独立参考分期。</p>
+<p>未达到连续4段条件时，潜伏期保留为空/null，并记录实际观察时长和右删失状态：即“观察截止时尚未出现该事件”。不能填成0、总实验时长或有利的估计值。未标记关灯的会话不具备可评价的关灯后潜伏期。交付包不预填临床实验结果。</p>
+</section>
+<section id="delta"><h2>13. N2后的可选Delta调制</h2>
+<p>默认N2之后保持固定声音。明确开启Delta模块后，只有已出现稳定原始N2终点、当前原始与音乐状态均处于N2/N3，且因果Delta采样有效时才接管：</p>
+<pre>G_post = 0.75 + 0.15*tanh(Delta_causal / S_delta)</pre>
+<p>沿用的Delta滤波为0.5–4 Hz单向滤波，保留预热与目标缓冲。设置100 ms目标缓冲不等于已经测得从设备采样到耳机发声的总延迟。这是随波形正负变化的幅度耦合，不等于严格相位靶向、CLAS或已验证的相位—幅度耦合（PAC）。W/N1中可以计算Delta，但不因此将其应用到音频。</p>
+</section>
+<section id="recording"><h2>14. 录制实际声音与音符日志</h2>
+<ol>
+<li>在Max点击 <strong>open wave</strong>，选择新的、不会覆盖旧数据的WAV路径。</li>
+<li>开启DSP，点击 <strong>1</strong>，录制限幅后的实际数字输出。</li>
+<li>停止时保留录音直至淡出结束，再点击 <strong>0</strong> 关闭文件。</li>
+<li>需要实际音符事件时，点击左下附近的日志按钮，选择新 <code>.jsonl</code> 路径。Max记录音符、计算机时钟、最新控制序号及状态；关闭工程时关闭日志。</li>
+</ol>
+<p>WAV记录点位于硬件耳机音量之前，不是耳边声压测量。Max计算机时钟与EEG采样时间尚未经过声学公共时钟校准；精确对齐需要结合序号及回环延迟实验。Python控制日志记录的是指令意图，不能替代实际声音录制。</p>
+</section>
+<section id="exports"><h2>15. 停止、保存与导出</h2>
+<p>正常结束使用 <strong>Stop and save</strong>（停止并保存）；需立即终止时使用 <strong>EMERGENCY STOP</strong>（急停）。核实状态为Stopped，并检查 <code>end_reason</code> 与 <code>raw_complete</code>。保存后出现导出链接。</p>
+<table><thead><tr><th>导出文件</th><th>含义</th></tr></thead><tbody>
+<tr><td>session.zip</td><td>完整会话：原始数据包、配置、原分期、控制、板卡时钟信息及全部新增日志。</td></tr>
+<tr><td>eeg.csv / eog.csv</td><td>采集电压与时间戳，导出不重新采样。</td></tr>
+<tr><td>classifications.csv</td><td>原始/稳定模型输出、概率与复核标记。</td></tr>
+<tr><td>features-2s.csv / features_2s.jsonl</td><td>ATR、频段功率、质量、A_eeg/A_audio与关灯后时间。</td></tr>
+<tr><td>staging-30s.csv / staging_30s.jsonl</td><td>用于终点的原始分期、独立音乐状态、门控与概率。</td></tr>
+<tr><td>controls.csv / events.jsonl</td><td>截止频率、增益及音乐控制字段，不是实际播放证据。</td></tr>
+<tr><td>baseline.json</td><td>锁定基线、有效覆盖、尺度与降级原因。</td></tr>
+<tr><td>endpoints.json</td><td>首次N2、稳定N2潜伏期、关灯零点、删失及实际观察时间。</td></tr>
+<tr><td>events-audit.jsonl / events_audit.jsonl</td><td>标定锁定、关灯、伪迹、终点与急停决策。</td></tr>
+</tbody></table>
+<p>真实会话位于 <code>backEnd/protocol_data/sessions/&lt;32字符会话ID&gt;</code>。将整个会话、Max WAV、音符日志和操作记录一同归档。旧界面导出的Delta WAV是派生控制信号，不是最终可听音乐的录音。</p>
+</section>
+<section id="analysis"><h2>16. 研究汇总与离线评价</h2>
+<pre>python tools/summarize_somnosync.py --output somnosync_endpoints.csv</pre>
+<p>该工具只读取真实保存的SomnoSync会话，保留参与者、条件、访视、顺序、标定失败、完整性和删失信息，不补造缺失访视，也不会对删失潜伏期直接执行简单配对t检验。正式研究需事先确定适用于同人重复测量、顺序效应与删失数据的分析方案。</p>
+<p>原 <code>offline_sleep</code> 离线重分析和五分类评价工具仍可用，但需要独立提供参考标签。空白标签模板、模型最大概率，或与模型自己标签的一致性，都不是实际准确率。旧统计API使用旧的baseline/sham/active标签，不是新版SomnoSync疗效分析。</p>
+</section>
+<section id="troubleshooting"><h2>17. 常见问题排查</h2>
+<table><thead><tr><th>现象</th><th>检查方法</th></tr></thead><tbody>
+<tr><td>后台启动失败</td><td>使用匹配的Python 3.12环境，查看模型环境检查。不要直接运行adapters.py作为主程序。</td></tr>
+<tr><td>显示旧界面</td><td>关闭占用8010的旧服务，刷新并核对版本；/legacy.html是有意保留的旧页面。</td></tr>
+<tr><td>没有采样数据</td><td>核对板卡IP/WiFi、8/16路设置、接线、LSL流名、来源是否唯一及时间戳。HTTP数据包入口仅用于回放。</td></tr>
+<tr><td>一直等待分期</td><td>检查至少约60秒上下文、硬质量控制、数据新鲜度与模型依赖；UNKNOWN不代表W。</td></tr>
+<tr><td>标定进入安全降级</td><td>检查睁闭眼操作、电极接触与有效覆盖。保留失败原因；结束后新建会话重新标定。</td></tr>
+<tr><td>没有EOG/额部门控</td><td>接入并正确配置真实通道，或明确使用功能受限的EEG模式。</td></tr>
+<tr><td>Sham来源被拒绝</td><td>提供另一参与者足够长的真实SomnoSync会话；不使用合成替代。</td></tr>
+<tr><td>RX变化但没有声音</td><td>检查arm、DSP、音频设备、主增益与混音、标定静音、关灯标记、REM、看门狗及耳机物理输出。</td></tr>
+<tr><td>没有N2终点</td><td>检查原始分期、连续4段要求、关灯零点与缺口；不要修改标签强行产生终点。</td></tr>
+<tr><td>截止频率变化慢</td><td>默认30秒指数时间常数会逐渐变化；目标与当前值不同，同时检查音乐状态投票。</td></tr>
+<tr><td>急停后无法继续</td><td>开始新Python会话并在Max明确重新arm；不要在中断访视内自动恢复。正常停止也需要下一次重新arm。</td></tr>
+</tbody></table>
+</section>
+<section id="acceptance"><h2>18. 验收与验证范围</h2>
+<p>客户实机验收应覆盖：实际设备静音采集、真实眼动/额部动作检查、Max试听、实际声音及音符日志录制、声学音量校准、完整停止导出与重新打开，以及使用独立参考标签验证分期。提出精确相位结论前，还需测量硬件和声学延迟。</p>
+<p>既有工程测试使用明确标注的合成已知信号和测试分类器，检查因果特征、基线锁定与降级、平滑、门控、原始终点独立性、缺口/删失、急停、HTTP服务采集及导出。Max JS调度、消息和工程结构在独立JavaScript测试环境中检查。上一轮共30项Python测试通过；本次中文化不改变算法，也不把这些既有测试算作新增实机测试。</p>
+<p><strong>上述检查不等于真实脑电硬件或Max DSP运行、全新完整YASA环境安装、耳边音量实测、人体舒适度/疗效验证、临床分期准确率或声学相位验证。</strong> 具体范围见 <code>handover/VALIDATION_REPORT.json</code>；交付包未将合成会话包装为真人结果。</p>
+</section>
+<section id="developer"><h2>19. 开发文件与OSC协议</h2>
+<p>新增核心为 <code>somno.py</code> 和 <code>somno_config.py</code>；原桥接与模型权重保留。设置 <code>ProtocolConfig.somno.enabled=false</code> 可保留原流程。新版音乐以20 Hz发送以下16字段；旧 <code>/sleep/control</code> 的字段不变：</p>
+<pre>/somno/control [sequence, stage_code, cutoff_hz, master_gain,
+  applied_a_audio, pad_mode, pad_envelope, melody_level,
+  pad_level, noise_level, bass_level, lights_out_elapsed_s,
+  condition_code, phase_code, lfo_hz, melody_octave]
+/somno/stop 1
+/somno/emergency 1</pre>
+<table><thead><tr><th>编码</th><th>对应含义</th></tr></thead><tbody>
+<tr><td>stage_code</td><td>W＝0，N1＝1，N2＝2，N3＝3，REM＝4。</td></tr>
+<tr><td>condition_code</td><td>Fixed＝0，Sham＝1，Real-Time＝2。</td></tr>
+<tr><td>phase_code</td><td>calibrating标定＝0，ready就绪＝1，running运行＝2，degraded降级＝3，emergency急停＝4。</td></tr>
+</tbody></table>
+<p>UDP发送成功不等于接收端已确认或实际播放。</p>
+<pre>python tools/build_somnosync_max.py
+python tools/build_somnosync_web.py
+python -m pytest tests -q
+node tests/test_max_js.cjs</pre>
+<p>Node只用于开发测试。新版网页是静态HTML/JS/CSS，不需要日常构建。若重新构建旧Vue应用，应随后运行 <code>build_somnosync_web.py</code> 恢复新版入口。中文手册源文件为 <code>docs/handbook_zh.html</code>；<code>START_HERE.html</code>、具名中文手册与应用内 <code>handbook.html</code> 为相同副本。英文源文件 <code>docs/handbook_source.html</code> 及具名英文手册保留供对照。</p>
+<p>Max官方对象说明：<a href="https://docs.cycling74.com/reference/adsr~/">adsr~</a>、<a href="https://docs.cycling74.com/reference/line~/">line~</a>、<a href="https://docs.cycling74.com/reference/udpreceive/">udpreceive</a>、<a href="https://docs.cycling74.com/reference/js/">js</a>。这些链接说明对象行为，不构成音乐映射的临床效果证据。</p>
+</section>
+</main></div></body></html>
+

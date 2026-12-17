@@ -1,0 +1,75 @@
+{
+  "kind": "Node VM with mocked Max js APIs",
+  "result": "PASS",
+  "test_count": 16,
+  "tests": [
+    {
+      "name": "Startup is muted; a profile without heartbeat cannot play remotely",
+      "passed": true
+    },
+    {
+      "name": "Velocity scale is audit-only; note velocity is normalized exactly once",
+      "passed": true
+    },
+    {
+      "name": "Same-pitch overlaps use separate voices and FIFO note-offs including release tails",
+      "passed": true
+    },
+    {
+      "name": "Channel and musical track form distinct note identities",
+      "passed": true
+    },
+    {
+      "name": "Stop melody preserves current tails and still accepts their due note-offs",
+      "passed": true
+    },
+    {
+      "name": "Pad groups all same-tick chord notes; note-offs do not erase the saved harmony",
+      "passed": true
+    },
+    {
+      "name": "Deep sleep without a preceding chord starts only pink noise",
+      "passed": true
+    },
+    {
+      "name": "SAFE blocks all three tracks; repeated hold and deep-bed commands do not postpone its deadline",
+      "passed": true
+    },
+    {
+      "name": "Fallback is status-only and cannot promote N1/deep sleep to W",
+      "passed": true
+    },
+    {
+      "name": "Heartbeat loss fades once, releases all voices, and requires an explicit recovery policy",
+      "passed": true
+    },
+    {
+      "name": "Empty phrase commits are audit-only, including cutoff zero in SAFE/STOP windows",
+      "passed": true
+    },
+    {
+      "name": "Transport stop clears harmony, releases voices and blocks new notes until a new policy",
+      "passed": true
+    },
+    {
+      "name": "Missing note-off is eventually released even when transport heartbeats continue",
+      "passed": true
+    },
+    {
+      "name": "Voice capacity failure fades safely rather than stealing a still-sounding voice",
+      "passed": true
+    },
+    {
+      "name": "Manual diagnostic requires arming, has a finite release, and is disabled during a stream",
+      "passed": true
+    },
+    {
+      "name": "Invalid OSC arguments and unknown addresses cannot trigger a voice",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "No Max runtime was present.",
+    "MSP graph, audio, listening quality and latency were not tested."
+  ]
+}

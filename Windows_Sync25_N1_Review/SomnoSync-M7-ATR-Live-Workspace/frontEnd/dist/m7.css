@@ -1,0 +1,11 @@
+*{box-sizing:border-box}body{margin:0;color:#243437;background:#f4f7f5;font:15px/1.5 system-ui,sans-serif}.wrap{width:min(100% - 32px,1000px);margin:auto}header{background:#194b47;color:white;padding:24px 0}h1{font-size:27px;margin:0}header p{margin:4px 0 0;color:#d7eeea}main{padding:18px 0 40px}section{border-top:1px solid #cadbd5;padding:18px 0 22px}h2{font-size:19px;margin:0 0 12px}p{margin:10px 0;overflow-wrap:anywhere}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}label{display:flex;flex-direction:column;gap:5px;min-width:0}input,select{width:100%;min-width:0;padding:9px;border:1px solid #96b4aa;border-radius:4px;background:white;color:inherit;font:inherit}.check{flex-direction:row;align-items:flex-start;margin:14px 0;gap:9px}.check input{width:18px;height:18px;flex:none;margin-top:2px}.hint{color:#526a66}.actions{display:flex;gap:10px;flex-wrap:wrap}button{border:0;border-radius:4px;padding:10px 16px;background:#20675d;color:white;font:inherit;cursor:pointer}button:disabled{opacity:.5;cursor:not-allowed}#stop{background:#8b4c3c}#server{color:#265851}#error{color:#a32f32;white-space:pre-wrap}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0}.stats div{border-top:2px solid #89afa3;padding-top:8px;min-width:0}dt{color:#526a66;font-size:12px}dd{margin:3px 0;overflow-wrap:anywhere;font-weight:600}pre{overflow:auto;max-height:350px;background:#e9efeb;padding:12px;font-size:12px}code{overflow-wrap:anywhere}details{margin-top:12px}[hidden]{display:none!important}@media(max-width:700px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+header nav{margin-top:8px}header a{color:#d7eeea}#mute{background:#8b4c3c}#player{font-weight:600}
+
+.audit{background:#e5efed;border-left:4px solid #205f56;padding:14px 18px;margin:16px 0}
+.audit p{margin:6px 0 0;font-size:14px;font-variant-numeric:tabular-nums}
+.audit strong{overflow-wrap:anywhere}
+input[readonly]{background:#e8efeb;color:#35554c}
+th,td{padding:7px 10px;border-bottom:1px solid #ccddd8;font-size:14px;white-space:nowrap}
+thead{background:#e5efed;position:sticky;top:0}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums}
+#exports a{color:#185d53;font-weight:600;padding:12px 0}#exports{gap:22px}

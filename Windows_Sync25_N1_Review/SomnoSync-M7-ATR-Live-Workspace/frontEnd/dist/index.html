@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SomnoSync Music</title><link rel="stylesheet" href="/somnosync.css"></head>
+<body><header><div><small>EEG ONLINE EXPERIMENT · REVISED MUSIC PROTOCOL</small><h1>SomnoSync</h1><p>Individual calibration, gentle music control and an independent raw-stage endpoint.</p></div><nav><a href="/m7.html">M7 live EEG</a><a href="/handbook.html" target="_blank">Operator handbook</a><a href="/legacy.html">Previous noise interface</a></nav></header>
+<main><p class="notice">Research prototype. Use real electrode positions and calibrated headphone levels. The arousal control is not a clinical anxiety score. Max must be opened separately; never run both Max patches on the same UDP port.</p>
+<form id="settings"><section><h2>1 · Connect and identify</h2><div class="grid">
+<label>Participant ID<input id="participant" value="P001" required pattern="[A-Za-z0-9_-]{1,64}"></label>
+<label>Study visit<select id="period"><option>1</option><option>2</option><option>3</option></select></label>
+<label>Allocation sequence<select id="sequence"><option value="">Engineering / not allocated</option><option>ABC</option><option>ACB</option><option>BAC</option><option>BCA</option><option>CAB</option><option>CBA</option></select></label>
+<label>Total recording duration (seconds, includes calibration)<input id="duration" type="number" value="2880" min="240" max="10800"></label>
+<label>Data source<select id="source"><option value="brainflow">Direct board via BrainFlow</option><option value="lsl">Existing LSL streams</option></select></label>
+<label>Board inputs<select id="board"><option>16</option><option>8</option></select></label>
+<label>Board IP<input id="boardip" value="192.168.4.1"></label>
+<label>Acquired EEG indices (zero-based)<input id="eegindices" value="0,2"></label>
+<label>Main EEG column within acquired EEG<input id="maincolumn" type="number" value="0" min="0" max="15"></label>
+<label>Actual main electrode position<input id="position" placeholder="C3, Fp1, or unknown" required></label>
+<label>Actual reference position<input id="reference" placeholder="M1/M2/SRB2 wiring as verified" required></label>
+<label class="check"><input id="eog" type="checkbox">Real bilateral EOG is connected</label>
+<label>EOG board indices<input id="eogindices" value="8,13"></label><label>EOG reference location<input id="eogreference"></label>
+<label>Frontal artifact columns within acquired EEG<input id="frontal" placeholder="Blank if absent; e.g. 2,3"></label>
+<label class="check"><input id="fullgates" type="checkbox">Require both real EOG and two frontal gates</label>
+<label>EEG LSL name<input id="eegstream" value="SleepEEG"></label><label>EOG LSL name<input id="eogstream" value="SleepEOG"></label>
+</div><p id="mapping">Default indices 0,2 acquire physical CH1 and CH3. Staging column 0 means the first acquired EEG. Electrode locations are not inferred from board numbers.</p>
+<details><summary>Six-lead wiring example</summary><p>On an 8-input board, an example is EEG indices 0,1,2,3 = C3,C4,Fp1,Fp2; EOG indices 4,5 = E1,E2. Main column 0; frontal columns 2,3. CH7/CH8 remain unused. This is an example, not automatic rewiring. Verify reference and BIAS separately.</p></details>
+<label class="check"><input id="verified" type="checkbox" required>I verified sockets, electrode locations, reference/BIAS, microvolt units and headset contact.</label>
+</section><section><h2>2 · Define the music condition</h2><div class="grid">
+<label>Pad control source<select id="condition"><option value="realtime">Real-Time · this participant</option><option value="fixed">Fixed · no breathing modulation</option><option value="sham">Sham · independent recorded sequence</option></select></label>
+<label class="check"><input id="musicengine" type="checkbox">Python generative music (real-time only)</label>
+<label>Fixed condition scope<select id="fixedscope"><option value="pad_only">Pad only · stage changes remain identical</option><option value="all_music">All music fixed · different experimental question</option></select></label>
+<label>Sham source session ID<input id="shamsource" placeholder="32-character saved independent session ID"></label>
+<label>After stable N2<select id="postn2"><option value="fixed">Fixed low-level pad · default</option><option value="delta">Exploratory causal Delta handoff</option></select></label>
+<label>Melody starting octave<select id="octave"><option>4</option><option>5</option></select></label>
+<label>Optional bass mix<input id="bass" type="number" value="0" min="0" max="1" step=".05"></label>
+<label>Melody mix<input id="melody" type="number" value=".18" min="0" max="1" step=".01"></label>
+<label>Pad mix<input id="pad" type="number" value=".70" min="0" max="1" step=".01"></label>
+<label>Pink texture mix<input id="noise" type="number" value=".12" min="0" max="1" step=".01"></label>
+<label>Measured headphone level (dBA, optional)<input id="spl" type="number" min="0" max="100" step=".1"></label>
+<label>Pre-session KSS (optional)<input id="kss" type="number" min="1" max="9"></label>
+<label>Previous sleep (hours, optional)<input id="sleephours" type="number" min="0" max="24" step=".1"></label>
+</div><p>Calibration: 60 seconds eyes open, then 120 seconds eyes closed. The baseline median maps to A_eeg = 0.5. Failed calibration uses fixed low-level audio, not fabricated personalized values.</p></section>
+<section><h2>3 · Connect Max</h2><p>Open <code>max/somnosync_music.maxpat</code> with its companion JS in the same folder. Check audio output, ARM and DSP. Initial digital output is zero. Choose actual WAV/event log paths in Max.</p><div class="grid">
+<label class="check"><input id="sound" type="checkbox">Enable Max music output after Lights out</label>
+<label>Max host<input id="oschost" value="127.0.0.1"></label><label>OSC port<input id="oscport" type="number" value="9000" min="1024" max="65535"></label>
+<label>Digital master ceiling (not dBA)<input id="gain" type="number" value=".005" min="0" max=".1" step=".001"></label>
+</div><p>Music cutoff targets: W 2500 Hz → N1 1200 Hz → N2 600 Hz → N3 400 Hz; REM fades out over 30 seconds. The Pad rhythm is approximately 0.12 Hz; it is not measured breathing.</p></section></form>
+<section class="session"><h2>4 · Run and monitor</h2><div class="actions"><button id="start">Start calibration</button><button id="lights" disabled>Mark Lights out · t = 0</button><button id="stop" disabled>Stop and save</button><button id="panic" class="danger" disabled>EMERGENCY STOP</button></div><p id="error" role="alert"></p>
+<div class="stats"><article><small>SESSION</small><strong id="phase">Not started</strong></article><article><small>RAW MODEL / ACOUSTIC</small><strong id="stages">— / —</strong></article><article><small>A_eeg / A_audio</small><strong id="arousal">— / —</strong></article><article><small>STABLE N2 LATENCY</small><strong id="endpoint">Not observed</strong></article></div>
+<p id="progress">Start with sound disabled for the first acquisition check.</p><p id="quality"></p><p id="sessionid"></p><p id="maxstatus">OSC transmission is not an acknowledgement of Max playback. Check RX sequence, DSP and actual audio recording in Max.</p><div id="downloads" class="downloads"></div>
+<details><summary>Latest evidence</summary><pre id="evidence">{}</pre></details></section>
+<section><h2>Saved sessions</h2><button id="load">Refresh saved sessions</button><select id="saved"><option value="">Choose session</option></select><div id="saveddownloads" class="downloads"></div></section>
+</main><footer>SomnoSync Music · <span id="version">Checking backend</span> · <a href="/handbook.html">Full English handbook</a></footer><script src="/somnosync.js"></script></body></html>

@@ -1,0 +1,193 @@
+{
+  "version": "0.7.0",
+  "source_w": "source/M6_W_reference.mid",
+  "regression_only_n1": "source/M6_N1_v10_regression_only.mid",
+  "role_map": "source/m6_musical_roles.csv",
+  "principle": "Low Cognitive Demand-Oriented Music Adaptation",
+  "approved_experimental_rules": {
+    "delete_added_event_pitch_times": [
+      {
+        "section": "A",
+        "relative_time_s": 4.5,
+        "pitch": "E4",
+        "reason": "short inner-phrase passing event; preserve surrounding G4-C5 contour; experimental deletion requiring listening confirmation"
+      },
+      {
+        "section": "A",
+        "relative_time_s": 9.0,
+        "pitch": "D4",
+        "reason": "short stepwise connector candidate in D-E-F figure; experimental deletion requiring listening confirmation"
+      },
+      {
+        "section": "A",
+        "relative_time_s": 20.625,
+        "pitch": "F4",
+        "reason": "short inner-phrase connector candidate; retain A4-G4 movement; experimental deletion requiring listening confirmation"
+      },
+      {
+        "section": "A",
+        "relative_time_s": 29.625,
+        "pitch": "F4",
+        "reason": "short connector candidate before G4 return; experimental deletion requiring listening confirmation"
+      },
+      {
+        "section": "B",
+        "relative_time_s": 4.5,
+        "pitch": "E4",
+        "reason": "short inner-phrase passing event; preserve surrounding G4-C5 contour; experimental deletion requiring listening confirmation"
+      },
+      {
+        "section": "B",
+        "relative_time_s": 9.0,
+        "pitch": "D4",
+        "reason": "short stepwise connector candidate in D-E-F figure; experimental deletion requiring listening confirmation"
+      },
+      {
+        "section": "B",
+        "relative_time_s": 20.625,
+        "pitch": "F4",
+        "reason": "short inner-phrase connector candidate; retain A4-G4 movement; experimental deletion requiring listening confirmation"
+      },
+      {
+        "section": "B",
+        "relative_time_s": 29.625,
+        "pitch": "F4",
+        "reason": "short connector candidate before G4 return; experimental deletion requiring listening confirmation"
+      },
+      {
+        "section": "C",
+        "relative_time_s": 4.5,
+        "pitch": "E4",
+        "reason": "short inner-phrase passing event; preserve surrounding G4-C5 contour; experimental deletion requiring listening confirmation"
+      },
+      {
+        "section": "C",
+        "relative_time_s": 9.0,
+        "pitch": "D4",
+        "reason": "short stepwise connector candidate in D-E-F figure; experimental deletion requiring listening confirmation"
+      },
+      {
+        "section": "C",
+        "relative_time_s": 20.625,
+        "pitch": "F4",
+        "reason": "short inner-phrase connector candidate; retain A4-G4 movement; experimental deletion requiring listening confirmation"
+      },
+      {
+        "section": "C",
+        "relative_time_s": 29.625,
+        "pitch": "F4",
+        "reason": "short connector candidate before G4 return; experimental deletion requiring listening confirmation"
+      },
+      {
+        "section": "A",
+        "relative_time_s": 11.625,
+        "pitch": "E4",
+        "reason": "short inner-phrase connector thinning experiment"
+      },
+      {
+        "section": "A",
+        "relative_time_s": 13.5,
+        "pitch": "D4",
+        "reason": "short repeated phrase-interior event thinning experiment"
+      },
+      {
+        "section": "B",
+        "relative_time_s": 11.625,
+        "pitch": "E4",
+        "reason": "short inner-phrase connector thinning experiment"
+      },
+      {
+        "section": "B",
+        "relative_time_s": 13.5,
+        "pitch": "D4",
+        "reason": "short repeated phrase-interior event thinning experiment"
+      },
+      {
+        "section": "C",
+        "relative_time_s": 11.625,
+        "pitch": "E4",
+        "reason": "short inner-phrase connector thinning experiment"
+      },
+      {
+        "section": "C",
+        "relative_time_s": 13.5,
+        "pitch": "D4",
+        "reason": "short repeated phrase-interior event thinning experiment"
+      }
+    ],
+    "octave_upper_keep_absolute_times_s": [
+      77.25,
+      88.5,
+      99.75,
+      106.5
+    ],
+    "octave_upper_policy": "keep selected 8 structural reinforcement points; remove other 11 upper octave doublings in C only",
+    "chord_merge_relative_times_s": [
+      12.75,
+      48.75,
+      84.75
+    ],
+    "chord_merge_policy": "merge consecutive identical G7 voicing re-articulation into one sustained event",
+    "velocity_scale": 0.82,
+    "preserve_bass": true,
+    "preserve_all_other_chords": true,
+    "preserve_theme_skeleton": true,
+    "anchor_score_event_ids_keep": [
+      0,
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      15,
+      16,
+      19,
+      22,
+      24,
+      25,
+      26,
+      29,
+      32,
+      35,
+      36,
+      37,
+      38,
+      41,
+      44,
+      47,
+      49,
+      50
+    ],
+    "c_section_octave_keep_absolute_times_s": [
+      77.25,
+      88.5,
+      99.75,
+      106.5
+    ],
+    "generation_mode": "anchor_skeleton_28_per_theme_statement"
+  },
+  "caveats": [
+    "This is an experimental N1 candidate profile based on MIDI structure inspection, not a validated optimal sleep profile.",
+    "The six G4/F4 deletion events are short added arrangement notes near cadential material; compare by listening before accepting.",
+    "The 8 retained octave doublings are a design choice, not a statistically established optimum.",
+    "N1 v10 is loaded only by the comparison script after generation; it is not used by the generator.",
+    "v0.3 is a stronger simplification candidate: only four octave doublings remain and all nine non-skeleton added melody events in A/B/C are removed. Listen for whether the added E4 removal weakens the connector.",
+    "v4 (candidate v4) removes 12 additional short inner-phrase notes: four mirrored positions in each A/B/C statement. These are score-skeleton notes, not proven ornaments; this is an experimental density-reduction test. Review phrase continuity at each deletion.",
+    "v5 is more aggressive than v4: adds six further short melody-event deletions (two mirrored positions per A/B/C). These notes are within the notated theme skeleton, so this deliberately tests how far theme-preserving reduction can go; review for loss of melodic continuity.",
+    "v6 candidate targets approximately 100 melody events: retain 28 of the 51 score-skeleton events per A/B/C theme statement, four selected upper-octave reinforcements in C, and the complete 14-event coda. This is a deliberate sparse-anchor experiment; it does not preserve every score note, only the selected structural anchors."
+  ],
+  "rearticulation_reduction": {
+    "enabled": true,
+    "scope": [
+      "A",
+      "B",
+      "C"
+    ],
+    "rule": "Merge contiguous same-pitch repeated note events, preserving total duration; do not merge CODA.",
+    "purpose": "Reduce onset density without deleting thematic pitch material."
+  }
+}

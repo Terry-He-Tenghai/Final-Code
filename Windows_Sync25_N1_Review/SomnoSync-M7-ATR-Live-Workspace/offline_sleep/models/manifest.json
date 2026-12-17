@@ -1,0 +1,16 @@
+{
+  "source": "https://github.com/raphaelvallat/yasa/tree/v0.7.0/src/yasa/classifiers",
+  "distribution": "yasa==0.7.0",
+  "model_release": "0.5.0",
+  "license": "BSD-3-Clause (see YASA-LICENSE.txt)",
+  "files": {
+    "clf_eeg_lgb_0.5.0.joblib": {
+      "sha256": "330c1afdc86396e0b6d9f1294d4c4796beb5f7e7cd38be424c10feae98867e31",
+      "bytes": 3410920
+    },
+    "clf_eeg+eog_lgb_0.5.0.joblib": {
+      "sha256": "86d726a3e6aa6195197ffbc9765f5e194c74358295ef331998c21f8badcebcc3",
+      "bytes": 3419550
+    }
+  }
+}

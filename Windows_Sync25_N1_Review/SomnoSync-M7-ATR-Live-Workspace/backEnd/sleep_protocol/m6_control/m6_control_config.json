@@ -1,0 +1,82 @@
+{
+  "confidence_thresholds": {
+    "default": 0.7,
+    "N1_to_W": 0.85
+  },
+  "dwell_seconds": {
+    "default": 30.0,
+    "N1_to_W": 90.0
+  },
+  "max_prediction_gap_seconds": 35.0,
+  "phrase_boundaries_seconds": [
+    0,
+    18,
+    36,
+    54,
+    72,
+    90,
+    108,
+    120
+  ],
+  "phrase_boundary_status": "candidate arrangement boundaries; must be confirmed against final score/phrase map before live deployment",
+  "dsp": {
+    "ramp_seconds": 20.0,
+    "cutoff_hz": {
+      "W": 8000,
+      "N1": 5000,
+      "N2": 3500,
+      "N3": 2500
+    },
+    "gain": {
+      "W": 0.65,
+      "N1": 0.52,
+      "N2": 0.42,
+      "N3": 0.35
+    },
+    "attack_ms": {
+      "W": 30,
+      "N1": 60,
+      "N2": 100,
+      "N3": 120
+    },
+    "reverb_mix": {
+      "W": 0.12,
+      "N1": 0.16,
+      "N2": 0.18,
+      "N3": 0.2
+    }
+  },
+  "watchdog": {
+    "timeout_seconds": 3.0,
+    "fade_seconds": 5.0,
+    "safe_gain": 0.0
+  },
+  "limiter": {
+    "enabled_in_design": true,
+    "ceiling_dbfs": -3.0,
+    "implementation_status": "specification_only_not_audio_processed"
+  },
+  "profiles": {
+    "W": {
+      "melody": "M6_W_reference",
+      "melody_enabled": true
+    },
+    "N1": {
+      "melody": "M6_N1_selected_v6",
+      "melody_enabled": true
+    },
+    "N2": {
+      "melody": "no_new_melody",
+      "melody_enabled": false
+    },
+    "N3": {
+      "melody": "no_new_melody",
+      "melody_enabled": false
+    },
+    "REM": {
+      "melody": "hold_safe_background",
+      "melody_enabled": false
+    }
+  },
+  "allow_provisional_predictions": false
+}
