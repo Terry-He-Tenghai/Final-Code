@@ -1,0 +1,885 @@
+{
+  "schema_version": "0.1",
+  "theme": "Brahms Lullaby / M6",
+  "sources": {
+    "score": "User-provided MusicXML transcription in conversation",
+    "midi_w": "M6_W_arrangement_v2(1).mid",
+    "midi_w_sha256": "23993ab87dc89856a37a9e42dadeb3d79344ee1819bb24d11753f7ede8ce7468"
+  },
+  "score_metadata": {
+    "key": "C major",
+    "time_signature": "3/4",
+    "tempo_bpm": 66,
+    "measure_count_including_pickup": 17,
+    "pickup_measure": 0,
+    "score_note_events": 51,
+    "total_quarter_beats_including_pickup": 49.0,
+    "duration_at_notated_tempo_s": 44.54545454545455,
+    "last_measure_quarter_beats": 2,
+    "last_measure_status": "incomplete relative to 3/4; confirm intended final bar/rest"
+  },
+  "midi_metadata": {
+    "tempo_bpm": 80,
+    "time_signature": "3/4",
+    "duration_s": 120,
+    "melody_events": 195,
+    "chord_events": 281,
+    "bass_events": 27
+  },
+  "alignment": {
+    "method": "global ordered pitch-sequence alignment; exact pitch matches; insertions/deletions permitted",
+    "score_events_aligned_exact_pitch": 51,
+    "score_events_total": 51,
+    "midi_events_total": 195,
+    "midi_events_not_in_score_alignment": 144,
+    "timing_alignment": "NOT_VALIDATED",
+    "interpretation": "The supplied score melody is an ordered pitch-sequence reference that can be aligned within the M6 W melody, but it does not provide a complete one-to-one transcription of all 195 MIDI melody events. It must not be used to auto-delete unmatched MIDI events."
+  },
+  "sections": [
+    {
+      "name": "A",
+      "start_s": 0,
+      "end_s": 36,
+      "status": "provisional arrangement section"
+    },
+    {
+      "name": "B",
+      "start_s": 36,
+      "end_s": 72,
+      "status": "provisional arrangement section"
+    },
+    {
+      "name": "C",
+      "start_s": 72,
+      "end_s": 108,
+      "status": "provisional arrangement section"
+    },
+    {
+      "name": "D",
+      "start_s": 108,
+      "end_s": 120,
+      "status": "provisional arrangement section"
+    }
+  ],
+  "score_measures": [
+    {
+      "measure": 0,
+      "events": [
+        {
+          "measure": 0,
+          "event_in_measure": 0,
+          "pitch_name": "E4",
+          "midi_pitch": 64,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 0.0,
+          "end_quarter_from_pickup": 0.5,
+          "notation_type": "eighth"
+        },
+        {
+          "measure": 0,
+          "event_in_measure": 1,
+          "pitch_name": "E4",
+          "midi_pitch": 64,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 0.5,
+          "end_quarter_from_pickup": 1.0,
+          "notation_type": "eighth"
+        }
+      ],
+      "measure_quarter_beats": 1
+    },
+    {
+      "measure": 1,
+      "events": [
+        {
+          "measure": 1,
+          "event_in_measure": 0,
+          "pitch_name": "G4",
+          "midi_pitch": 67,
+          "duration_divisions": 3,
+          "duration_quarter_beats": 1.5,
+          "start_quarter_from_pickup": 1.0,
+          "end_quarter_from_pickup": 2.5,
+          "notation_type": "dotted_quarter"
+        },
+        {
+          "measure": 1,
+          "event_in_measure": 1,
+          "pitch_name": "E4",
+          "midi_pitch": 64,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 2.5,
+          "end_quarter_from_pickup": 3.0,
+          "notation_type": "eighth"
+        },
+        {
+          "measure": 1,
+          "event_in_measure": 2,
+          "pitch_name": "E4",
+          "midi_pitch": 64,
+          "duration_divisions": 2,
+          "duration_quarter_beats": 1.0,
+          "start_quarter_from_pickup": 3.0,
+          "end_quarter_from_pickup": 4.0,
+          "notation_type": "quarter"
+        }
+      ],
+      "measure_quarter_beats": 3
+    },
+    {
+      "measure": 2,
+      "events": [
+        {
+          "measure": 2,
+          "event_in_measure": 0,
+          "pitch_name": "G4",
+          "midi_pitch": 67,
+          "duration_divisions": 4,
+          "duration_quarter_beats": 2.0,
+          "start_quarter_from_pickup": 4.0,
+          "end_quarter_from_pickup": 6.0,
+          "notation_type": "half"
+        },
+        {
+          "measure": 2,
+          "event_in_measure": 1,
+          "pitch_name": "E4",
+          "midi_pitch": 64,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 6.0,
+          "end_quarter_from_pickup": 6.5,
+          "notation_type": "eighth"
+        },
+        {
+          "measure": 2,
+          "event_in_measure": 2,
+          "pitch_name": "G4",
+          "midi_pitch": 67,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 6.5,
+          "end_quarter_from_pickup": 7.0,
+          "notation_type": "eighth"
+        }
+      ],
+      "measure_quarter_beats": 3
+    },
+    {
+      "measure": 3,
+      "events": [
+        {
+          "measure": 3,
+          "event_in_measure": 0,
+          "pitch_name": "C5",
+          "midi_pitch": 72,
+          "duration_divisions": 2,
+          "duration_quarter_beats": 1.0,
+          "start_quarter_from_pickup": 7.0,
+          "end_quarter_from_pickup": 8.0,
+          "notation_type": "quarter"
+        },
+        {
+          "measure": 3,
+          "event_in_measure": 1,
+          "pitch_name": "B4",
+          "midi_pitch": 71,
+          "duration_divisions": 2,
+          "duration_quarter_beats": 1.0,
+          "start_quarter_from_pickup": 8.0,
+          "end_quarter_from_pickup": 9.0,
+          "notation_type": "quarter"
+        },
+        {
+          "measure": 3,
+          "event_in_measure": 2,
+          "pitch_name": "A4",
+          "midi_pitch": 69,
+          "duration_divisions": 2,
+          "duration_quarter_beats": 1.0,
+          "start_quarter_from_pickup": 9.0,
+          "end_quarter_from_pickup": 10.0,
+          "notation_type": "quarter"
+        }
+      ],
+      "measure_quarter_beats": 3
+    },
+    {
+      "measure": 4,
+      "events": [
+        {
+          "measure": 4,
+          "event_in_measure": 0,
+          "pitch_name": "A4",
+          "midi_pitch": 69,
+          "duration_divisions": 2,
+          "duration_quarter_beats": 1.0,
+          "start_quarter_from_pickup": 10.0,
+          "end_quarter_from_pickup": 11.0,
+          "notation_type": "quarter"
+        },
+        {
+          "measure": 4,
+          "event_in_measure": 1,
+          "pitch_name": "G4",
+          "midi_pitch": 67,
+          "duration_divisions": 2,
+          "duration_quarter_beats": 1.0,
+          "start_quarter_from_pickup": 11.0,
+          "end_quarter_from_pickup": 12.0,
+          "notation_type": "quarter"
+        },
+        {
+          "measure": 4,
+          "event_in_measure": 2,
+          "pitch_name": "D4",
+          "midi_pitch": 62,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 12.0,
+          "end_quarter_from_pickup": 12.5,
+          "notation_type": "eighth"
+        },
+        {
+          "measure": 4,
+          "event_in_measure": 3,
+          "pitch_name": "E4",
+          "midi_pitch": 64,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 12.5,
+          "end_quarter_from_pickup": 13.0,
+          "notation_type": "eighth"
+        }
+      ],
+      "measure_quarter_beats": 3
+    },
+    {
+      "measure": 5,
+      "events": [
+        {
+          "measure": 5,
+          "event_in_measure": 0,
+          "pitch_name": "F4",
+          "midi_pitch": 65,
+          "duration_divisions": 2,
+          "duration_quarter_beats": 1.0,
+          "start_quarter_from_pickup": 13.0,
+          "end_quarter_from_pickup": 14.0,
+          "notation_type": "quarter"
+        },
+        {
+          "measure": 5,
+          "event_in_measure": 1,
+          "pitch_name": "D4",
+          "midi_pitch": 62,
+          "duration_divisions": 2,
+          "duration_quarter_beats": 1.0,
+          "start_quarter_from_pickup": 14.0,
+          "end_quarter_from_pickup": 15.0,
+          "notation_type": "quarter"
+        },
+        {
+          "measure": 5,
+          "event_in_measure": 2,
+          "pitch_name": "D4",
+          "midi_pitch": 62,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 15.0,
+          "end_quarter_from_pickup": 15.5,
+          "notation_type": "eighth"
+        },
+        {
+          "measure": 5,
+          "event_in_measure": 3,
+          "pitch_name": "E4",
+          "midi_pitch": 64,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 15.5,
+          "end_quarter_from_pickup": 16.0,
+          "notation_type": "eighth"
+        }
+      ],
+      "measure_quarter_beats": 3
+    },
+    {
+      "measure": 6,
+      "events": [
+        {
+          "measure": 6,
+          "event_in_measure": 0,
+          "pitch_name": "F4",
+          "midi_pitch": 65,
+          "duration_divisions": 4,
+          "duration_quarter_beats": 2.0,
+          "start_quarter_from_pickup": 16.0,
+          "end_quarter_from_pickup": 18.0,
+          "notation_type": "half"
+        },
+        {
+          "measure": 6,
+          "event_in_measure": 1,
+          "pitch_name": "D4",
+          "midi_pitch": 62,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 18.0,
+          "end_quarter_from_pickup": 18.5,
+          "notation_type": "eighth"
+        },
+        {
+          "measure": 6,
+          "event_in_measure": 2,
+          "pitch_name": "F4",
+          "midi_pitch": 65,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 18.5,
+          "end_quarter_from_pickup": 19.0,
+          "notation_type": "eighth"
+        }
+      ],
+      "measure_quarter_beats": 3
+    },
+    {
+      "measure": 7,
+      "events": [
+        {
+          "measure": 7,
+          "event_in_measure": 0,
+          "pitch_name": "B4",
+          "midi_pitch": 71,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 19.0,
+          "end_quarter_from_pickup": 19.5,
+          "notation_type": "eighth"
+        },
+        {
+          "measure": 7,
+          "event_in_measure": 1,
+          "pitch_name": "A4",
+          "midi_pitch": 69,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 19.5,
+          "end_quarter_from_pickup": 20.0,
+          "notation_type": "eighth"
+        },
+        {
+          "measure": 7,
+          "event_in_measure": 2,
+          "pitch_name": "G4",
+          "midi_pitch": 67,
+          "duration_divisions": 2,
+          "duration_quarter_beats": 1.0,
+          "start_quarter_from_pickup": 20.0,
+          "end_quarter_from_pickup": 21.0,
+          "notation_type": "quarter"
+        },
+        {
+          "measure": 7,
+          "event_in_measure": 3,
+          "pitch_name": "B4",
+          "midi_pitch": 71,
+          "duration_divisions": 2,
+          "duration_quarter_beats": 1.0,
+          "start_quarter_from_pickup": 21.0,
+          "end_quarter_from_pickup": 22.0,
+          "notation_type": "quarter"
+        }
+      ],
+      "measure_quarter_beats": 3
+    },
+    {
+      "measure": 8,
+      "events": [
+        {
+          "measure": 8,
+          "event_in_measure": 0,
+          "pitch_name": "C5",
+          "midi_pitch": 72,
+          "duration_divisions": 4,
+          "duration_quarter_beats": 2.0,
+          "start_quarter_from_pickup": 22.0,
+          "end_quarter_from_pickup": 24.0,
+          "notation_type": "half"
+        },
+        {
+          "measure": 8,
+          "event_in_measure": 1,
+          "pitch_name": "C4",
+          "midi_pitch": 60,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 24.0,
+          "end_quarter_from_pickup": 24.5,
+          "notation_type": "eighth"
+        },
+        {
+          "measure": 8,
+          "event_in_measure": 2,
+          "pitch_name": "C4",
+          "midi_pitch": 60,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 24.5,
+          "end_quarter_from_pickup": 25.0,
+          "notation_type": "eighth"
+        }
+      ],
+      "measure_quarter_beats": 3
+    },
+    {
+      "measure": 9,
+      "events": [
+        {
+          "measure": 9,
+          "event_in_measure": 0,
+          "pitch_name": "C5",
+          "midi_pitch": 72,
+          "duration_divisions": 4,
+          "duration_quarter_beats": 2.0,
+          "start_quarter_from_pickup": 25.0,
+          "end_quarter_from_pickup": 27.0,
+          "notation_type": "half"
+        },
+        {
+          "measure": 9,
+          "event_in_measure": 1,
+          "pitch_name": "A4",
+          "midi_pitch": 69,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 27.0,
+          "end_quarter_from_pickup": 27.5,
+          "notation_type": "eighth"
+        },
+        {
+          "measure": 9,
+          "event_in_measure": 2,
+          "pitch_name": "F4",
+          "midi_pitch": 65,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 27.5,
+          "end_quarter_from_pickup": 28.0,
+          "notation_type": "eighth"
+        }
+      ],
+      "measure_quarter_beats": 3
+    },
+    {
+      "measure": 10,
+      "events": [
+        {
+          "measure": 10,
+          "event_in_measure": 0,
+          "pitch_name": "G4",
+          "midi_pitch": 67,
+          "duration_divisions": 4,
+          "duration_quarter_beats": 2.0,
+          "start_quarter_from_pickup": 28.0,
+          "end_quarter_from_pickup": 30.0,
+          "notation_type": "half"
+        },
+        {
+          "measure": 10,
+          "event_in_measure": 1,
+          "pitch_name": "E4",
+          "midi_pitch": 64,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 30.0,
+          "end_quarter_from_pickup": 30.5,
+          "notation_type": "eighth"
+        },
+        {
+          "measure": 10,
+          "event_in_measure": 2,
+          "pitch_name": "C4",
+          "midi_pitch": 60,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 30.5,
+          "end_quarter_from_pickup": 31.0,
+          "notation_type": "eighth"
+        }
+      ],
+      "measure_quarter_beats": 3
+    },
+    {
+      "measure": 11,
+      "events": [
+        {
+          "measure": 11,
+          "event_in_measure": 0,
+          "pitch_name": "F4",
+          "midi_pitch": 65,
+          "duration_divisions": 2,
+          "duration_quarter_beats": 1.0,
+          "start_quarter_from_pickup": 31.0,
+          "end_quarter_from_pickup": 32.0,
+          "notation_type": "quarter"
+        },
+        {
+          "measure": 11,
+          "event_in_measure": 1,
+          "pitch_name": "G4",
+          "midi_pitch": 67,
+          "duration_divisions": 2,
+          "duration_quarter_beats": 1.0,
+          "start_quarter_from_pickup": 32.0,
+          "end_quarter_from_pickup": 33.0,
+          "notation_type": "quarter"
+        },
+        {
+          "measure": 11,
+          "event_in_measure": 2,
+          "pitch_name": "A4",
+          "midi_pitch": 69,
+          "duration_divisions": 2,
+          "duration_quarter_beats": 1.0,
+          "start_quarter_from_pickup": 33.0,
+          "end_quarter_from_pickup": 34.0,
+          "notation_type": "quarter"
+        }
+      ],
+      "measure_quarter_beats": 3
+    },
+    {
+      "measure": 12,
+      "events": [
+        {
+          "measure": 12,
+          "event_in_measure": 0,
+          "pitch_name": "G4",
+          "midi_pitch": 67,
+          "duration_divisions": 4,
+          "duration_quarter_beats": 2.0,
+          "start_quarter_from_pickup": 34.0,
+          "end_quarter_from_pickup": 36.0,
+          "notation_type": "half"
+        },
+        {
+          "measure": 12,
+          "event_in_measure": 1,
+          "pitch_name": "C4",
+          "midi_pitch": 60,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 36.0,
+          "end_quarter_from_pickup": 36.5,
+          "notation_type": "eighth"
+        },
+        {
+          "measure": 12,
+          "event_in_measure": 2,
+          "pitch_name": "C4",
+          "midi_pitch": 60,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 36.5,
+          "end_quarter_from_pickup": 37.0,
+          "notation_type": "eighth"
+        }
+      ],
+      "measure_quarter_beats": 3
+    },
+    {
+      "measure": 13,
+      "events": [
+        {
+          "measure": 13,
+          "event_in_measure": 0,
+          "pitch_name": "C5",
+          "midi_pitch": 72,
+          "duration_divisions": 4,
+          "duration_quarter_beats": 2.0,
+          "start_quarter_from_pickup": 37.0,
+          "end_quarter_from_pickup": 39.0,
+          "notation_type": "half"
+        },
+        {
+          "measure": 13,
+          "event_in_measure": 1,
+          "pitch_name": "A4",
+          "midi_pitch": 69,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 39.0,
+          "end_quarter_from_pickup": 39.5,
+          "notation_type": "eighth"
+        },
+        {
+          "measure": 13,
+          "event_in_measure": 2,
+          "pitch_name": "F4",
+          "midi_pitch": 65,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 39.5,
+          "end_quarter_from_pickup": 40.0,
+          "notation_type": "eighth"
+        }
+      ],
+      "measure_quarter_beats": 3
+    },
+    {
+      "measure": 14,
+      "events": [
+        {
+          "measure": 14,
+          "event_in_measure": 0,
+          "pitch_name": "G4",
+          "midi_pitch": 67,
+          "duration_divisions": 4,
+          "duration_quarter_beats": 2.0,
+          "start_quarter_from_pickup": 40.0,
+          "end_quarter_from_pickup": 42.0,
+          "notation_type": "half"
+        },
+        {
+          "measure": 14,
+          "event_in_measure": 1,
+          "pitch_name": "E4",
+          "midi_pitch": 64,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 42.0,
+          "end_quarter_from_pickup": 42.5,
+          "notation_type": "eighth"
+        },
+        {
+          "measure": 14,
+          "event_in_measure": 2,
+          "pitch_name": "C4",
+          "midi_pitch": 60,
+          "duration_divisions": 1,
+          "duration_quarter_beats": 0.5,
+          "start_quarter_from_pickup": 42.5,
+          "end_quarter_from_pickup": 43.0,
+          "notation_type": "eighth"
+        }
+      ],
+      "measure_quarter_beats": 3
+    },
+    {
+      "measure": 15,
+      "events": [
+        {
+          "measure": 15,
+          "event_in_measure": 0,
+          "pitch_name": "F4",
+          "midi_pitch": 65,
+          "duration_divisions": 2,
+          "duration_quarter_beats": 1.0,
+          "start_quarter_from_pickup": 43.0,
+          "end_quarter_from_pickup": 44.0,
+          "notation_type": "quarter"
+        },
+        {
+          "measure": 15,
+          "event_in_measure": 1,
+          "pitch_name": "E4",
+          "midi_pitch": 64,
+          "duration_divisions": 2,
+          "duration_quarter_beats": 1.0,
+          "start_quarter_from_pickup": 44.0,
+          "end_quarter_from_pickup": 45.0,
+          "notation_type": "quarter"
+        },
+        {
+          "measure": 15,
+          "event_in_measure": 2,
+          "pitch_name": "D4",
+          "midi_pitch": 62,
+          "duration_divisions": 2,
+          "duration_quarter_beats": 1.0,
+          "start_quarter_from_pickup": 45.0,
+          "end_quarter_from_pickup": 46.0,
+          "notation_type": "quarter"
+        }
+      ],
+      "measure_quarter_beats": 3
+    },
+    {
+      "measure": 16,
+      "events": [
+        {
+          "measure": 16,
+          "event_in_measure": 0,
+          "pitch_name": "C4",
+          "midi_pitch": 60,
+          "duration_divisions": 4,
+          "duration_quarter_beats": 2.0,
+          "start_quarter_from_pickup": 46.0,
+          "end_quarter_from_pickup": 48.0,
+          "notation_type": "half"
+        }
+      ],
+      "measure_quarter_beats": 2
+    }
+  ],
+  "n1_generation_policy": {
+    "source_of_generation": "M6 W only plus manually confirmed score/phrase-role rules",
+    "n1_v10_role": "regression_reference_only",
+    "automatic_deletion": "disabled_until_manual_role_confirmation",
+    "protect": [
+      "theme anchors",
+      "necessary connectors",
+      "cadential notes",
+      "phrase beginnings/endings"
+    ],
+    "candidate_reduction": [
+      "confirmed ornaments",
+      "redundant octave doubling where not structurally essential"
+    ]
+  },
+  "review_flags": [
+    "MusicXML is a single-staff melodic skeleton, not the full piano arrangement.",
+    "The 51 score notes align in order and pitch to the first 36 seconds of the W melody; W contains three additional melodic events in that span.",
+    "The three unmatched W events are candidates for added arrangement notes, not automatically ornaments; human musical review is required before N1 deletion.",
+    "The MusicXML notated tempo is 66 BPM, while W MIDI is 80 BPM; onset alignment indicates the same rhythmic skeleton scaled to 80 BPM.",
+    "The final MusicXML measure contains two quarter-note beats; including the one-beat pickup, total length is 48 quarter beats and maps to 36 seconds at 80 BPM. Verify the final-bar notation against the source edition.",
+    "The score does not provide chords, bass, or octave-doubling arrangement; those remain sourced from W MIDI."
+  ],
+  "decision": {
+    "musicxml_role": "THEME_SKELETON_REFERENCE",
+    "midi_w_role": "ARRANGEMENT_AND_TIMING_REFERENCE",
+    "n1_v10_role": "REGRESSION_REFERENCE_ONLY",
+    "confirmed_by_user": true,
+    "interpretation": {
+      "musicxml_controls": [
+        "theme identity",
+        "ordered melodic pitch material",
+        "notated measure structure",
+        "notated note-value relationships"
+      ],
+      "w_midi_controls": [
+        "120-second arrangement timeline",
+        "actual tempo and performed onset timing",
+        "chord accompaniment",
+        "bass support",
+        "octave-doubling arrangement",
+        "MIDI velocities"
+      ],
+      "not_to_assume": [
+        "MusicXML 66 BPM equals W MIDI 80 BPM",
+        "51 score events map one-to-one to all 195 W melody events",
+        "unmatched W notes are automatically ornaments"
+      ]
+    },
+    "next_step": "Use MusicXML as the thematic skeleton and W MIDI as the arrangement source to build a reviewed phrase/role map; generate N1 from W plus explicit rules, never from N1 reference."
+  },
+  "version": "0.4",
+  "score_to_w_alignment": {
+    "method": "global subsequence alignment of 51 score melody pitches against first 54 W melody events; exact pitch matches with MIDI-only inserted events allowed",
+    "score_note_events": 51,
+    "matched_exact_pitch_events": 51,
+    "w_first_section_melody_events": 54,
+    "extra_w_events_in_first_section": [
+      {
+        "midi_event_index": 38,
+        "start_s": 25.5,
+        "pitch": "E4",
+        "duration_s": 0.375,
+        "status": "unmatched_added_event_candidate_not_automatically_ornament"
+      },
+      {
+        "midi_event_index": 48,
+        "start_s": 32.25,
+        "pitch": "F4",
+        "duration_s": 0.375,
+        "status": "unmatched_added_event_candidate_not_automatically_ornament"
+      },
+      {
+        "midi_event_index": 49,
+        "start_s": 32.625,
+        "pitch": "G4",
+        "duration_s": 0.1875,
+        "status": "unmatched_added_event_candidate_not_automatically_ornament"
+      }
+    ],
+    "timing_fit": {
+      "midi_seconds_per_score_quarter": 0.7511632699990926,
+      "intercept_s": -0.0003014255679260588,
+      "r_squared": 0.9998961043397262,
+      "implied_midi_bpm": 79.87611002342072,
+      "score_notated_bpm": 66,
+      "w_midi_bpm": 80,
+      "interpretation": "Score rhythmic positions align closely with W MIDI after tempo scaling."
+    },
+    "first_theme_duration_s": 36.0,
+    "score_total_quarter_beats": 48,
+    "duration_at_66_bpm_s": 43.63636363636363,
+    "duration_at_80_bpm_s": 36.0,
+    "status": "STRONG_MELODIC_SKELETON_ALIGNMENT_FOR_FIRST_36_SECONDS"
+  },
+  "cross_section_mapping": {
+    "A_to_B": "Exact 54-event melody pitch sequence and onset offsets: B = A + 36s.",
+    "A_to_C": "After collapsing simultaneous octave-doubled notes to one lower representative per onset/pitch-class, C contains the same 54-event melody sequence as A, with onsets C = A + 72s.",
+    "C_octave_doubling_groups": 19,
+    "C_total_onset_groups": 54,
+    "C_raw_melody_events": 73,
+    "C_collapsed_base_events": 54,
+    "score_to_A_B_C": "All 51 score melody notes map in order to the repeated theme in A, B, and the collapsed C base sequence.",
+    "extra_arrangement_events": [
+      {
+        "A_event_index": 38,
+        "A_start_s": 25.5,
+        "B_start_s": 61.5,
+        "C_start_s": 97.5,
+        "pitch": "E4",
+        "duration_s": 0.375,
+        "C_octave_doubled": false,
+        "interpretation": "MIDI-added event outside supplied 51-note score skeleton; function unresolved, do not auto-delete"
+      },
+      {
+        "A_event_index": 49,
+        "A_start_s": 32.625,
+        "B_start_s": 68.625,
+        "C_start_s": 104.625,
+        "pitch": "G4",
+        "duration_s": 0.1875,
+        "C_octave_doubled": false,
+        "interpretation": "MIDI-added event outside supplied 51-note score skeleton; function unresolved, do not auto-delete"
+      },
+      {
+        "A_event_index": 50,
+        "A_start_s": 32.8125,
+        "B_start_s": 68.8125,
+        "C_start_s": 104.8125,
+        "pitch": "F4",
+        "duration_s": 0.1875,
+        "C_octave_doubled": false,
+        "interpretation": "MIDI-added event outside supplied 51-note score skeleton; function unresolved, do not auto-delete"
+      }
+    ],
+    "interpretation": "Strong evidence for a recurring 51-note thematic skeleton plus 3 added MIDI events in each A/B/C theme statement. The three added events' musical function is not yet determined."
+  },
+  "phrase_role_decision": {
+    "confirmed_structural_facts": [
+      "A/B melody event sequence repeats exactly with +36s offset",
+      "C melody after octave-doubling collapse repeats A with +72s offset",
+      "C contains 19 onset groups with octave doubling out of 54 groups",
+      "51-note MusicXML theme maps as an ordered subsequence of each A/B/C theme statement"
+    ],
+    "not_confirmed": [
+      "Whether the seven candidate units P1-P6/CODA are all formal phrases",
+      "Whether the three extra notes are ornaments, connectors, or arrangement fills",
+      "Exact harmonic functions at every phrase boundary"
+    ],
+    "N1_policy_now": [
+      "Preserve all 51 theme skeleton notes in each theme statement",
+      "Do not automatically delete the 3 added MIDI events until manually classified",
+      "For C, treat octave doubling as a separate arrangement layer; decide whether to thin upper octave without removing base theme",
+      "Preserve terminal cadence and final tonic"
+    ]
+  }
+}

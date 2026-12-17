@@ -1,0 +1,3 @@
+version,n,unknown,stable_N2_when_true_W,stable_N2_hits,true_N2,true_N1,stable_N1_correct,stable_N1_wrong,admitted_N1_correct,admitted_N1_wrong,admitted_W_correct,admitted_W_wrong
+old,3293,0,19,558,665,350,236,128,57,19,708,15
+new,3293,83,13,539,665,350,227,119,132,38,825,34

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SomnoSync · EEG4 v2.5 Max 实时监测</title>
+  <link rel="stylesheet" href="/m7.css">
+  <link rel="stylesheet" href="/monitor.css?v=25">
+  <script src="/monitor.js?v=25" defer></script>
+  <link rel="stylesheet" href="/channels.css?v=25">
+  <script src="/channels.js?v=25" defer></script>
+  <script src="/m7.js?v=monitor-v25-mac-n1" defer></script>
+  <style>
+    #maxlink{background:#fff;border:1px solid #ccded8;border-radius:12px;padding:18px 20px;margin-bottom:16px}
+    #maxlink .head,.stream{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+    #maxlink .target{background:#edf4f2;border-radius:6px;padding:6px 9px;color:#165e54;font:14px ui-monospace,monospace}
+    #maxlink h2{margin:0}#maxlink code{overflow-wrap:anywhere;font-size:14px;color:#135e54}
+    #maxlink p,#maxlink summary{font-size:14px}#maxlink summary{cursor:pointer;color:#17675e}
+    #maxlink .stream{margin-top:14px;border-top:1px solid #d8e5e0;padding-top:14px}
+    #maxlink #teststop{background:#84513d}#txstate,#streamNote{font-weight:600;color:#17675e;overflow-wrap:anywhere}
+    #maxlink #txinfo{font-size:14px;color:#4b6863;margin:3px 0}
+    #maxlink #linkError{color:#983624}#linkError:empty{display:none}
+    #maxlink details{margin-top:10px}#maxlink .route{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:13px}
+    #maxlink .route div{background:#f5f8f7;border-radius:7px;padding:9px 12px}
+    @media(max-width:660px){#maxlink{padding:14px}#maxlink .route{grid-template-columns:1fr;gap:6px}}
+  </style>
+</head>
+<body>
+    <a id="rhfloat" hidden href="#live4" role="alert"></a>
+  <div id="page4">
+  <header><div class="wrap"><h1>M7 脑电监测 · v2.5 Max</h1><p>自由通道测试　 /　 四导分期 · ANPHY 29 人模型　 /　 Max 双声道同步录音</p></div></header>
+  <main class="wrap">
+    <p id="server" role="status">正在连接后端…</p>
+    <details><summary>连接说明</summary><p class="hint">请在运行服务的同一台电脑上打开当前地址 <code id="pageurl"></code>。切换到脑电帽 Wi-Fi 后，本机页面仍通过 localhost 工作，不需要互联网。保持启动服务的终端窗口开启。若此页面在另一台设备打开，127.0.0.1 指的是那台设备，无法连接这台电脑。</p></details>
+    <section id="sync25">
+      <div class="head"><h2>Max 录音与同步</h2><a href="/api/sleep-protocol/m7/test-mix" id="wavtest" download hidden>试听上次测试 WAV</a></div>
+      <label class="check"><input type="checkbox" id="rec25" checked>四导采集时自动录制 Max 最终立体声混音，保留校准期静音</label>
+      <label class="check"><input type="checkbox" id="preset25">联调选项　允许已确认 N2 后的低可信稳定 N1 短时播放预制 N1，默认只保留背景</label>
+      <p id="mix25" role="status">开始前请打开新版两个 Max 补丁，开启 DSP，勾选允许发声。先做 15 秒联调。</p>
+      <p id="meter25" class="hint"></p><p id="qc25" role="alert" style="color:#94391f"></p>
+      <p class="hint">本机录音，不录麦克风。建议 48 kHz，60 分钟请预留 5 GB 空间。15 秒联调单独录音，四导录音和音乐启动互相独立。</p>
+    </section>
+    <section>
+      <h2>1. 选择通道与确认接线</h2>
+      <form id="settings" autocomplete="off">
+        <div id="modebar" role="group" aria-label="快速选择采集模式">
+          <button type="button" id="goFour" data-mode="boundary4">四导分期 <small>Fp1、Fp2、C3、C4 · 可启用音乐</small></button>
+          <button type="button" id="goTest" data-mode="channel_test">自由通道测试 <small>勾选任意通道 · 波形、频谱与保存</small></button>
+        </div>
+        <div class="grid">
+          <label>采集模式<select id="engine"><option value="boundary4">四导分期 · Boundary60</option><option value="channel_test">自由通道测试 · 只看信号</option><option value="yasa_rolling">单导 · YASA（需旧依赖）</option></select></label>
+          <label>记录编号<input id="participant" value="TRIAL01" pattern="[A-Za-z0-9_-]{1,64}" required></label>
+          <label>采集方式<select id="source"><option value="brainflow">Cyton WiFi / Daisy WiFi 直连</option><option value="lsl">已有 EEG LSL 数据流</option></select></label>
+          <label><span id="durtext">采集时长（秒，含 180 秒校准）</span><input id="duration" type="number" value="2700" min="181" max="10800" required></label>
+          <label class="board-field">采集板通道数<select id="board"><option value="16">16</option><option value="8">8</option></select></label>
+          <label class="board-field">采集板 IP<input id="boardip" value="192.168.4.1"></label>
+          <label>EEG 通道序号（从 0 开始，逗号分隔）<input id="eegindices" value="0,1,2,3" required></label>
+          <label>分期使用第几个已选 EEG 通道（从 0 开始）<input id="maincolumn" type="number" value="0" min="0" max="15" required></label>
+          <label>电极位置（按数据列排列）<input id="position" placeholder="如 C3；按实际接线填写" required></label>
+          <label>参考电极<input id="reference" placeholder="按实际接线填写" required></label>
+          <label class="lsl-field" hidden>EEG LSL 数据流名称<input id="eegstream" value="SleepEEG"></label>
+        </div>
+        <label class="check"><input id="eog" type="checkbox">还连接了真正的双侧眼电（EOG）</label>
+        <div id="eog-fields" class="grid" hidden>
+          <label class="board-field">EOG 板通道序号<input id="eogindices" value="8,13"></label>
+          <label class="lsl-field" hidden>EOG LSL 数据流名称<input id="eogstream" value="SleepEOG"></label>
+          <label>EOG 实际参考电极位置<input id="eogreference" placeholder="按实际接线填写"></label>
+        </div>
+        <div id="routing">
+          <div class="routebar"><strong id="route-title"></strong><div id="tools">
+            <button id="resetPorts" type="button">恢复默认</button>
+            <button id="pickAll" type="button">全选</button><button id="pickNone" type="button">清空</button>
+          </div></div>
+          <p id="helpPort" class="hint"></p>
+          <div id="plugs"></div><div id="picks"></div>
+          <div id="choice" aria-live="polite"></div>
+          <p id="map4" class="hint">核对接线后再开始。REF → SRB2　GND → BIAS　·　250 Hz，单位 µV。音乐的连续 Alpha/Theta 取 Fp1。</p>
+        </div>
+        <p class="hint">直连仅支持项目指定的 Cyton WiFi 路径。使用 LSL 时请先运行已核验的采集发布程序；此页不会代替它。通道序号只是输入编号，不代表电极位置。</p>
+        <label><input type="checkbox" checked id="assistN1"> N1 辅助分类（独立 YASA 复核）</label>
+<label><input type="checkbox" checked id="transN1"> 扩展 W/N2 → N1 过渡识别（仅 EEG，需开启辅助分类）</label>
+<label class="check"><input id="verified" type="checkbox" required>我已实际确认电极位置、参考/BIAS、通道、单位和接触情况</label>
+        <label class="check"><input id="fixed-w" type="checkbox">Control 组：保持 EEG 采集，音乐始终使用原始 W（u = 1）</label>
+      </form>
+    <div id="mapinfo" style="background:#e5f3ef;border-left:4px solid #087467;border-radius:6px;padding:12px 16px;margin:3px 0">
+      <b>四导自适应试用版　基线 u＝0.80　 /　 触底 z＝−2.25</b>
+      <div>默认 45 分钟，含 3 分钟校准。请按获批方案核对时长。试自适应音乐时不勾选固定 W。采集结束下载完整 ZIP，打开 trial_summary.txt 查看同场 0.85 离线对照。</div>
+    </div>
+
+    </section>
+    <section>
+      <h2 id="runTitle">2. 脑电采集与校准</h2>
+      <p id="calNote">静音采集开始后，前 60 秒睁眼，接下来 120 秒闭眼。四导模式默认静音。需要听音乐时，校准就绪且信号有效后，手动点击下方的“启动 M7 音乐”。请只开一个实验页面，保持电脑唤醒。</p>
+      <div class="actions"><button id="start" type="button" disabled>开始静音采集</button><button id="stop" type="button" disabled>停止并保存</button></div>
+      <p id="error" role="alert"></p>
+      <dl class="stats"><div><dt>会话</dt><dd id="session">未开始</dd></div><div><dt>校准</dt><dd id="calibration">未开始</dd></div><div><dt>信号</dt><dd id="signal">未验证</dd></div><div><dt>分期 / Alpha-Theta</dt><dd id="feature">等待数据</dd></div></dl>
+      <p id="instruction">确认硬件后再开始采集。</p>
+      <div class="audit"><strong id="active-model">等待启动</strong><p id="why"></p><p id="leads"></p></div>
+      <div id="live4">
+        <div class="diagstrip">
+          <div class="diagtitle"><span class="diagdot"></span><strong id="rhname" role="status">1.3 Hz　等待采集</strong><span id="rhcount"></span></div>
+          <div id="rhmsg"></div><div id="rhd"></div>
+        </div>
+        <div class="livecard">
+          <div class="row4"><h3>音乐控制曲线</h3>
+            <div class="seg4" id="span4" aria-label="时间范围"><button type="button" data-val="120" aria-pressed="true">2 分钟</button><button type="button" data-val="600" aria-pressed="false">10 分钟</button></div>
+          </div>
+          <p id="atrhint" class="hint"></p>
+          <div class="num4">
+            <div><span>相对基线 z</span><strong id="z4">—</strong></div>
+            <div><span>即时 A</span><strong id="a4">—</strong></div>
+            <div><span>平滑预览 u</span><strong id="u4">—</strong></div>
+            <div><span>播放器 u</span><strong id="pu4">—</strong></div>
+          </div>
+          <div class="lg4"><span style="color:#7655a0">━ z</span><span style="color:#067565">━ 即时 A</span><span style="color:#966221">┄ 预览 u</span><span style="color:#1a58aa">━ 播放器 u</span></div>
+          <canvas id="zline" role="img" aria-label="相对闭眼基线的 z 时间曲线"></canvas>
+          <canvas id="auline" role="img" aria-label="A 与两种 u 的时间曲线"></canvas>
+          <p id="routestate" class="caption4"></p>
+          <details><summary>曲线如何用于音乐</summary>
+            <p>四导负责分期，连续控制取 Fp1。约每 2 秒计算最近 4 秒的 Alpha 与 Theta 功率对数比，参考个人闭眼基线得到 z。紫色虚线标出 z＝−2.25。A ≈ σ(0.863984z＋1.324925)，持续稳定在 z＝0 时 u＝0.80，持续稳定在 z＝−2.25 时 u＝0。</p>
+            <p>预览 u 取近 20 秒质量合格的 A 均值，减去 0.35 再除以 0.55，限于 0 至 1。播放器会独立检查分期和置信度，在有效输入上平滑。蓝线来自播放器实际控制器，受控制模式和启动时刻影响。旋律在乐句边界更新。曲线不能证明 Max 已经出声。</p>
+          </details>
+        </div>
+        <div class="livecard">
+          <div class="row4"><h3>四导实时频谱</h3><div id="band4" class="seg4" aria-label="频谱范围">
+            <button type="button" data-val="30" aria-pressed="true">0.5–30 Hz</button><button type="button" data-val="4" aria-pressed="false">放大 0.5–4 Hz</button></div>
+          </div>
+          <p class="hint" id="spectime"></p>
+          <div class="specgrid" id="sgrid"></div>
+          <div class="lg4"><span><i></i> 1.1–1.5 Hz 观察区</span><span>横轴 Hz　纵轴 dB（相对 1 μV²/Hz）</span></div>
+          <details><summary>报警条件与排查方法</summary><p>频谱显示最近 10 秒。报警单独使用不重叠的 30 秒合格分期窗。C3 与 C4 的主峰都落在 1.1–1.5 Hz、峰位相差不超过 0.1 Hz、两路共同峰附近各自功率占比至少 25%、带通波形相关系数至少 0.60，并通过周期及波形相似度检查，才记录一次候选。连续两窗符合后静音报警。数据无效或中断时重新计数。</p>
+          <p>先记录报警时间，对照枕头压迫、线束牵拉和各导接触情况，按设备说明检查参考电极。此提示不判断脉搏、打鼾或睡眠阶段。报警不滤波，不改分期，不控制声音。</p></details>
+          <p id="alarmlog" class="hint"></p>
+          <p id="monfail" role="alert"></p>
+        </div>
+      </div>
+      <h3>最近 8 秒脑电</h3>
+      <p id="wave-info" class="hint">等待脑电数据。</p>
+      <canvas id="wave" width="940" height="240" style="width:100%;background:white" aria-label="最近八秒脑电波形"></canvas>
+      <div id="testPanel" hidden>
+        <h3>通道信号与频谱</h3><p class="hint" id="spectrumNote"></p>
+        <div id="signalGrid"></div>
+      </div>
+      <div id="resultTable"><h3>睡眠分期记录</h3>
+      <h3>N1 辅助检查</h3><p>单独使用 YASA 主通道及可用的第二列复核。前 180 秒为校准期。辅助结果不控制音乐，新增 N1 需人工复核。</p>
+<pre id="auxN1" style="white-space:pre-wrap"></pre><button type="button" id="saveN1">下载辅助结果 CSV</button>
+<p id="epoch-info" class="hint">等待首个分期窗口。</p>
+      <div style="overflow:auto;max-height:16rem">
+        <table style="width:100%;text-align:left"><thead><tr><th>窗口结束秒数</th><th>模型原始分期</th><th>稳定分期</th><th>五分类 P(N1)</th><th>事件分数 / 阈值</th><th>质控或状态</th></tr></thead><tbody id="epochs"></tbody></table>
+      </div>
+      <p class="hint">四导原始分期取融合与边界处理后的结果。五分类 P(N1) 和事件分数是两个不同数值。播放器还有独立的置信度和驻留要求。UNKNOWN 表示暂不判定。</p>
+      </div>
+      <div class="actions" id="exports" hidden><strong id="lastSession"></strong><a id="eegcsv" download>下载所选 EEG CSV</a><a id="csv" download>下载逐窗分期 CSV</a><a id="allfiles" download>下载完整记录 ZIP（含试验小结）</a></div>
+      <details><summary>原始状态与故障信息</summary><pre id="evidence">{}</pre></details>
+    </section>
+    <section id="maxlink">
+      <div class="head"><h2>Max 音频联调</h2><span class="target">OSC　127.0.0.1:9000</span></div>
+      <p>请在本机打开本次解压文件夹中的两个补丁，先调低音量。Mac 可双击 <code>04_Open_Max.command</code>。无需接脑电帽即可联调。</p>
+      <div class="route">
+        <div><strong>1　开启 DSP</strong><br><code>SomnoSync_Audio_Engine.maxpat</code></div>
+        <div><strong>2　勾选「允许发声」</strong><br><code>SomnoSync_Receiver.maxpat</code></div>
+      </div>
+      <div class="stream">
+        <div class="actions"><button id="testosc" type="button" disabled>发送 15 秒测试</button>
+          <button id="teststop" type="button" disabled>停止测试</button></div>
+        <div><strong role="status" id="txstate">正在检查发送器…</strong><p id="txinfo"></p></div>
+      </div>
+      <p role="alert" id="linkError"></p>
+      <p class="hint">测试用模拟 W、N1 输入，独立保存。顶部显示 Max 回传和测试录音峰值。下载联调 WAV 后在播放器中试听。没有 Max 时仍可静音采集。</p>
+      <details><summary>没有声音时如何检查</summary><p>只打开这两个补丁。关闭占用 UDP 9000 的其他接收器。确认 Max 输出设备、DSP 和「允许发声」，观察 Receiver 是否出现 PROFILE_W 或 PROFILE_N1。需要立即静音时，直接取消「允许发声」。</p></details>
+    </section>
+    <section id="music-section">
+      <h2>3. 实时音乐与 Max</h2>
+      <p>校准就绪且信号有效后，点击「启动 M7 音乐」。等待下一乐句，在 Max 核实发声。关闭网页不会自动停止发送，结束前请点「停止并保存」。</p>
+      <p id="streamNote"></p>
+      <div class="actions"><button id="play" type="button" disabled>启动 M7 音乐</button><button id="mute" type="button" disabled>停止 M7 音乐</button></div>
+      <p id="player" role="status">正在检查播放器…</p>
+      <p id="music-readiness" class="hint">等待采集与校准。</p>
+      <p class="hint">实验 ZIP 包含控制、音符及 OSC 发送记录。请检查顶部的 WAV 时钟与电平。同步通过后，完整 ZIP 内有 WAV、时间锚点和样本索引。当前后端 <code id="baseurl"></code>。</p>
+    </section>
+  </main>
+  </div>
+</body>
+</html>

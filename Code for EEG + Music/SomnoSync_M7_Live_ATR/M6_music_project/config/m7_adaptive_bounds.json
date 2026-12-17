@@ -1,0 +1,127 @@
+{
+  "version": "M7_Lite_0.2_replay",
+  "source_w": "source/M6_W_reference.mid",
+  "skeleton": "reference/M6_Unified_Phrase_Skeleton_v0_4.json",
+  "role_map": "source/m6_musical_roles.csv",
+  "fallback": {
+    "W": "source/M6_W_reference.mid",
+    "N1": "outputs/production/M6_N1_selected_v6.mid"
+  },
+  "generation": {
+    "window_bars": 4,
+    "time_signature": [
+      3,
+      4
+    ],
+    "tempo_bpm": 80,
+    "double_buffer": true,
+    "commit_at_phrase_boundary": true
+  },
+  "music_bounds": {
+    "melody_density": {
+      "W": 1.0,
+      "N1": 0.5231
+    },
+    "velocity_scale": {
+      "W": 1.0,
+      "N1": 0.82
+    },
+    "duration_scale": {
+      "W": 1.0,
+      "N1": 1.1
+    },
+    "chord_density": {
+      "W": 1.0,
+      "N1": 0.9573
+    },
+    "cutoff_hz": {
+      "W": 5000.0,
+      "N1": 3000.0
+    },
+    "anchor_retention": {
+      "W": 1.0,
+      "N1": 1.0
+    }
+  },
+  "anchor_policy": {
+    "core_score_event_ids": [
+      0,
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      15,
+      16,
+      19,
+      22,
+      24,
+      25,
+      26,
+      29,
+      32,
+      35,
+      36,
+      37,
+      38,
+      41,
+      44,
+      47,
+      49,
+      50
+    ],
+    "keep_coda_all": true,
+    "keep_octave_absolute_times_s": [
+      77.25,
+      88.5,
+      99.75,
+      106.5
+    ],
+    "deletion_priority_order": [
+      "ornament",
+      "passing",
+      "secondary"
+    ]
+  },
+  "control": {
+    "confidence_threshold": 0.7,
+    "stage_dwell_s": 30.0,
+    "arousal_smoothing_window_s": 20.0,
+    "arousal_interp_window": [
+      0.35,
+      0.9
+    ],
+    "stale_timeout_s": 3.0,
+    "prediction_timeout_s": 35.0,
+    "timeout_contract": {
+      "stale_timeout_s": "raw_stream_heartbeat_or_legacy_dense_frames",
+      "prediction_timeout_s": "classification_epoch_or_reference_annotation"
+    }
+  },
+  "stage_policy": {
+    "W": "adaptive_melody",
+    "N1": "adaptive_melody",
+    "N2": "no_new_melody",
+    "N3": "no_new_melody",
+    "REM": "no_new_melody",
+    "UNKNOWN": "safe_hold_then_fade"
+  },
+  "fallback_policy": {
+    "unknown_after_N1": "hold_soft_or_pad",
+    "unknown_after_N2_N3_REM": "pad_then_fade",
+    "never_jump_to_W_from_unknown": true,
+    "hold_seconds": 30.0,
+    "fade_seconds": 15.0
+  },
+  "calibration_meta": {
+    "melody_density_N1": "derived_from_M6_N1_selected_v6_event_count",
+    "chord_density_N1": "derived_from_M6_N1_selected_v6_event_count",
+    "duration_scale_N1": "provisional_engineering_candidate",
+    "cutoff_hz": "placeholder_until_Max_audio_validation",
+    "reference_replay": "stage labels only; confidence and arousal remain null; no classifier re-run"
+  }
+}

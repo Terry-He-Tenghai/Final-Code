@@ -1,0 +1,7 @@
+Sync25 Mac 版｜N1 辅助与过渡识别
+请解压到新的可写目录，使用本机 Python 3.12 和 Max。首次安装需要联网。通过 Homebrew 安装 libomp、liblsl（brew install libomp labstreaminglayer/tap/lsl）。使用原生架构 Python。
+首次在终端输入 cd 后加空格，拖入本文件夹并回车。执行 bash 01_Setup.command 完成依赖安装及自检。失败后修复环境再重跑。日常双击 00_Run.command 或执行 bash 00_Run.command，打开 http://127.0.0.1:8012/m7.html 。关闭旧版服务后再运行。
+04_Open_Max.command 依次打开原有音频引擎和接收器。先调低音量，确认 Max 音频、ARM 和接收状态。按原流程设置四导 Fp1、Fp2、C3、C4，60 秒睁眼加 120 秒闭眼。勾选 N1 辅助分类及扩展 W/N2 → N1，采集后查看 N1 辅助检查。仅通道测试不分期。
+四导主分期控制音乐。独立辅助流程用第 1 列 Fp1 为主，第 2 列 Fp2 复核。过渡识别仅用于纯 EEG 和因果上下文。辅助分不能解释为临床概率。辅助新增以 YASA 原始行为参照，不能直接与四导主结果相减。信号不合格或上下文不足可无评分。
+停止保存后下载辅助 CSV，或用 08_Open_Recordings.command 打开 sessions 下对应目录中的 m7_n1.csv。按 end_s 与主分期对齐。主结果和双声道录音沿用 Sync25。05 为离线分析，06 安装可选 librosa，07 为实时分析。
+板卡时间偏差范围超过 0.5 秒时只记录 board_clock.jsonl 的 clock_warning，复核对应时段。其他连接异常仍可能中断。正式使用前请实测采集、分期、声音和录音。

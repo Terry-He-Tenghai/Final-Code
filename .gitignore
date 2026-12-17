@@ -1,0 +1,16 @@
+# Participant recordings, classifications, and experiment outputs stay local.
+/Experiment result for EEG test/
+**/data/replay/
+
+# Local environment and generated files.
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.sqlite3
+*.db
+*.log
+.admin_token

@@ -1,0 +1,56 @@
+[
+  {
+    "stage": "W",
+    "method": "stage5",
+    "n": 1079,
+    "brier": 0.07082562039826472,
+    "accepted": 866,
+    "correct": 849,
+    "wrong": 17
+  },
+  {
+    "stage": "W",
+    "method": "fusion",
+    "n": 1079,
+    "brier": 0.035800992741819894,
+    "accepted": 1068,
+    "correct": 1027,
+    "wrong": 41
+  },
+  {
+    "stage": "N1",
+    "method": "stage5",
+    "n": 342,
+    "brier": 0.22517938537500182,
+    "accepted": 78,
+    "correct": 59,
+    "wrong": 19
+  },
+  {
+    "stage": "N1",
+    "method": "fusion",
+    "n": 342,
+    "brier": 0.21299794639529493,
+    "accepted": 185,
+    "correct": 143,
+    "wrong": 42
+  },
+  {
+    "stage": "N2",
+    "method": "stage5",
+    "n": 744,
+    "brier": 0.16176672514220233,
+    "accepted": 598,
+    "correct": 496,
+    "wrong": 102
+  },
+  {
+    "stage": "N2",
+    "method": "fusion",
+    "n": 744,
+    "brier": 0.1566511431022745,
+    "accepted": 582,
+    "correct": 484,
+    "wrong": 98
+  }
+]

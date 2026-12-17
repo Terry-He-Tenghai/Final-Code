@@ -1,0 +1,504 @@
+﻿track,event_index,start_s,end_s,duration_s,pitch,pitch_name,velocity,section,phrase_candidate,score_skeleton_event_id,role,confidence,evidence,n1_action
+M6_W_Melody,0,0.0,0.375,0.375,64,E4,90,A,P1,0,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,1,0.375,0.75,0.375,64,E4,90,A,P1,1,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,2,0.75,1.875,1.125,67,G4,90,A,P1,2,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,3,1.875,2.25,0.375,64,E4,90,A,P1,3,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,4,2.25,3.0,0.75,64,E4,90,A,P1,4,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,5,3.0,4.5,1.5,67,G4,90,A,P1,5,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,6,4.5,4.875,0.375,64,E4,90,A,P1,6,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,7,4.875,5.25,0.375,67,G4,90,A,P1,7,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,8,5.25,6.0,0.75,72,C5,90,A,P1,8,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,9,6.0,7.125,1.125,71,B4,90,A,P1,9,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,10,7.125,7.5,0.375,69,A4,90,A,P1,10,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,11,7.5,8.25,0.75,69,A4,90,A,P1,11,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,12,8.25,9.0,0.75,67,G4,90,A,P1,12,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,13,9.0,9.375,0.375,62,D4,90,A,P1,13,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,14,9.375,9.75,0.375,64,E4,90,A,P1,14,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,15,9.75,10.5,0.75,65,F4,90,A,P1,15,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,16,10.5,11.25,0.75,62,D4,90,A,P1,16,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,17,11.25,11.625,0.375,62,D4,90,A,P1,17,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,18,11.625,12.0,0.375,64,E4,90,A,P1,18,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,19,12.0,12.75,0.75,65,F4,90,A,P1,19,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,20,13.5,13.875,0.375,62,D4,90,A,P1,20,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,21,13.875,14.25,0.375,65,F4,90,A,P1,21,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,22,14.25,14.625,0.375,71,B4,90,A,P1,22,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,23,14.625,15.0,0.375,69,A4,90,A,P1,23,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,24,15.0,15.75,0.75,67,G4,90,A,P1,24,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,25,15.75,16.5,0.75,71,B4,90,A,P1,25,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,26,16.5,17.25,0.75,72,C5,90,A,P1,26,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,27,18.0,18.375,0.375,60,C4,90,A,P2,27,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,28,18.375,18.75,0.375,60,C4,90,A,P2,28,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,29,18.75,20.25,1.5,72,C5,90,A,P2,29,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,30,20.25,20.625,0.375,69,A4,90,A,P2,30,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,31,20.625,21.0,0.375,65,F4,90,A,P2,31,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,32,21.0,22.5,1.5,67,G4,90,A,P2,32,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,33,22.5,22.875,0.375,64,E4,90,A,P2,33,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,34,22.875,23.25,0.375,60,C4,90,A,P2,34,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,35,23.25,24.0,0.75,65,F4,90,A,P2,35,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,36,24.0,24.75,0.75,67,G4,90,A,P2,36,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,37,24.75,25.5,0.75,69,A4,90,A,P2,37,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,38,25.5,25.875,0.375,64,E4,90,A,P2,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,39,25.875,27.0,1.125,67,G4,90,A,P2,38,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,40,27.0,27.375,0.375,60,C4,90,A,P2,39,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,41,27.375,27.75,0.375,60,C4,90,A,P2,40,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,42,27.75,29.25,1.5,72,C5,90,A,P2,41,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,43,29.25,29.625,0.375,69,A4,90,A,P2,42,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,44,29.625,30.0,0.375,65,F4,90,A,P2,43,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,45,30.0,31.5,1.5,67,G4,90,A,P2,44,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,46,31.5,31.875,0.375,64,E4,90,A,P2,45,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,47,31.875,32.25,0.375,60,C4,90,A,P2,46,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,48,32.25,32.625,0.375,65,F4,90,A,P2,47,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,49,32.625,32.8125,0.1875,67,G4,90,A,P2,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,50,32.8125,33.0,0.1875,65,F4,90,A,P2,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,51,33.0,33.75,0.75,64,E4,90,A,P2,48,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,52,33.75,34.5,0.75,62,D4,90,A,P2,49,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,53,34.5,36.0,1.5,60,C4,90,A,P2,50,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,54,36.0,36.375,0.375,64,E4,84,B,P3,0,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,55,36.375,36.75,0.375,64,E4,84,B,P3,1,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,56,36.75,37.875,1.125,67,G4,84,B,P3,2,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,57,37.875,38.25,0.375,64,E4,84,B,P3,3,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,58,38.25,39.0,0.75,64,E4,84,B,P3,4,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,59,39.0,40.5,1.5,67,G4,84,B,P3,5,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,60,40.5,40.875,0.375,64,E4,84,B,P3,6,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,61,40.875,41.25,0.375,67,G4,84,B,P3,7,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,62,41.25,42.0,0.75,72,C5,84,B,P3,8,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,63,42.0,43.125,1.125,71,B4,84,B,P3,9,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,64,43.125,43.5,0.375,69,A4,84,B,P3,10,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,65,43.5,44.25,0.75,69,A4,84,B,P3,11,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,66,44.25,45.0,0.75,67,G4,84,B,P3,12,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,67,45.0,45.375,0.375,62,D4,82,B,P3,13,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,68,45.375,45.75,0.375,64,E4,82,B,P3,14,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,69,45.75,46.5,0.75,65,F4,82,B,P3,15,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,70,46.5,47.25,0.75,62,D4,82,B,P3,16,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,71,47.25,47.625,0.375,62,D4,82,B,P3,17,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,72,47.625,48.0,0.375,64,E4,82,B,P3,18,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,73,48.0,48.75,0.75,65,F4,82,B,P3,19,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,74,49.5,49.875,0.375,62,D4,82,B,P3,20,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,75,49.875,50.25,0.375,65,F4,82,B,P3,21,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,76,50.25,50.625,0.375,71,B4,82,B,P3,22,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,77,50.625,51.0,0.375,69,A4,82,B,P3,23,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,78,51.0,51.75,0.75,67,G4,82,B,P3,24,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,79,51.75,52.5,0.75,71,B4,82,B,P3,25,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,80,52.5,53.25,0.75,72,C5,82,B,P3,26,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,81,54.0,54.375,0.375,60,C4,84,B,P4,27,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,82,54.375,54.75,0.375,60,C4,84,B,P4,28,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,83,54.75,56.25,1.5,72,C5,84,B,P4,29,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,84,56.25,56.625,0.375,69,A4,84,B,P4,30,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,85,56.625,57.0,0.375,65,F4,84,B,P4,31,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,86,57.0,58.5,1.5,67,G4,84,B,P4,32,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,87,58.5,58.875,0.375,64,E4,84,B,P4,33,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,88,58.875,59.25,0.375,60,C4,84,B,P4,34,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,89,59.25,60.0,0.75,65,F4,84,B,P4,35,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,90,60.0,60.75,0.75,67,G4,84,B,P4,36,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,91,60.75,61.5,0.75,69,A4,84,B,P4,37,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,92,61.5,61.875,0.375,64,E4,84,B,P4,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,93,61.875,63.0,1.125,67,G4,84,B,P4,38,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,94,63.0,63.375,0.375,60,C4,80,B,P4,39,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,95,63.375,63.75,0.375,60,C4,80,B,P4,40,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,96,63.75,65.25,1.5,72,C5,80,B,P4,41,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,97,65.25,65.625,0.375,69,A4,80,B,P4,42,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,98,65.625,66.0,0.375,65,F4,80,B,P4,43,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,99,66.0,67.5,1.5,67,G4,80,B,P4,44,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,100,67.5,67.875,0.375,64,E4,80,B,P4,45,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,101,67.875,68.25,0.375,60,C4,80,B,P4,46,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,102,68.25,68.625,0.375,65,F4,80,B,P4,47,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,103,68.625,68.8125,0.1875,67,G4,80,B,P4,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,104,68.8125,69.0,0.1875,65,F4,80,B,P4,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,105,69.0,69.75,0.75,64,E4,80,B,P4,48,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,106,69.75,70.5,0.75,62,D4,80,B,P4,49,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,107,70.5,72.0,1.5,60,C4,80,B,P4,50,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,108,72.0,72.375,0.375,64,E4,82,C,P5,0,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,109,72.0,72.375,0.375,76,E5,46,C,P5,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,110,72.375,72.75,0.375,64,E4,82,C,P5,1,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,111,72.75,73.875,1.125,67,G4,82,C,P5,2,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,112,72.75,73.875,1.125,79,G5,46,C,P5,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,113,73.875,74.25,0.375,64,E4,82,C,P5,3,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,114,74.25,75.0,0.75,64,E4,82,C,P5,4,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,115,75.0,76.5,1.5,67,G4,82,C,P5,5,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,116,75.0,76.5,1.5,79,G5,46,C,P5,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,117,76.5,76.875,0.375,64,E4,82,C,P5,6,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,118,76.875,77.25,0.375,67,G4,82,C,P5,7,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,119,77.25,78.0,0.75,72,C5,82,C,P5,8,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,120,77.25,78.0,0.75,84,C6,46,C,P5,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,121,78.0,79.125,1.125,71,B4,82,C,P5,9,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,122,78.0,79.125,1.125,83,B5,46,C,P5,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,123,79.125,79.5,0.375,69,A4,82,C,P5,10,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,124,79.5,80.25,0.75,69,A4,82,C,P5,11,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,125,80.25,81.0,0.75,67,G4,82,C,P5,12,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,126,80.25,81.0,0.75,79,G5,46,C,P5,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,127,81.0,81.375,0.375,62,D4,82,C,P5,13,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,128,81.0,81.375,0.375,74,D5,46,C,P5,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,129,81.375,81.75,0.375,64,E4,82,C,P5,14,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,130,81.75,82.5,0.75,65,F4,82,C,P5,15,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,131,82.5,83.25,0.75,62,D4,82,C,P5,16,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,132,83.25,83.625,0.375,62,D4,82,C,P5,17,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,133,83.625,84.0,0.375,64,E4,82,C,P5,18,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,134,84.0,84.75,0.75,65,F4,82,C,P5,19,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,135,85.5,85.875,0.375,62,D4,82,C,P5,20,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,136,85.875,86.25,0.375,65,F4,82,C,P5,21,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,137,86.25,86.625,0.375,71,B4,82,C,P5,22,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,138,86.625,87.0,0.375,69,A4,82,C,P5,23,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,139,87.0,87.75,0.75,67,G4,82,C,P5,24,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,140,87.0,87.75,0.75,79,G5,46,C,P5,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,141,87.75,88.5,0.75,71,B4,82,C,P5,25,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,142,87.75,88.5,0.75,83,B5,46,C,P5,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,143,88.5,89.25,0.75,72,C5,82,C,P5,26,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,144,88.5,89.25,0.75,84,C6,46,C,P5,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,145,90.0,90.375,0.375,60,C4,82,C,P6,27,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,146,90.0,90.375,0.375,72,C5,46,C,P6,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,147,90.375,90.75,0.375,60,C4,82,C,P6,28,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,148,90.75,92.25,1.5,72,C5,82,C,P6,29,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,149,90.75,92.25,1.5,84,C6,46,C,P6,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,150,92.25,92.625,0.375,69,A4,82,C,P6,30,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,151,92.625,93.0,0.375,65,F4,82,C,P6,31,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,152,93.0,94.5,1.5,67,G4,82,C,P6,32,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,153,93.0,94.5,1.5,79,G5,46,C,P6,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,154,94.5,94.875,0.375,64,E4,82,C,P6,33,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,155,94.875,95.25,0.375,60,C4,82,C,P6,34,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,156,95.25,96.0,0.75,65,F4,82,C,P6,35,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,157,96.0,96.75,0.75,67,G4,82,C,P6,36,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,158,96.0,96.75,0.75,79,G5,46,C,P6,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,159,96.75,97.5,0.75,69,A4,82,C,P6,37,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,160,97.5,97.875,0.375,64,E4,82,C,P6,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,161,97.875,99.0,1.125,67,G4,82,C,P6,38,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,162,97.875,99.0,1.125,79,G5,46,C,P6,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,163,99.0,99.375,0.375,60,C4,82,C,P6,39,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,164,99.0,99.375,0.375,72,C5,46,C,P6,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,165,99.375,99.75,0.375,60,C4,82,C,P6,40,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,166,99.75,101.25,1.5,72,C5,82,C,P6,41,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,167,99.75,101.25,1.5,84,C6,46,C,P6,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,168,101.25,101.625,0.375,69,A4,82,C,P6,42,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,169,101.625,102.0,0.375,65,F4,82,C,P6,43,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,170,102.0,103.5,1.5,67,G4,82,C,P6,44,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,171,102.0,103.5,1.5,79,G5,46,C,P6,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,172,103.5,103.875,0.375,64,E4,82,C,P6,45,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,173,103.875,104.25,0.375,60,C4,82,C,P6,46,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,174,104.25,104.625,0.375,65,F4,82,C,P6,47,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,175,104.625,104.8125,0.1875,67,G4,82,C,P6,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,176,104.8125,105.0,0.1875,65,F4,82,C,P6,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,177,105.0,105.75,0.75,64,E4,82,C,P6,48,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,178,105.75,106.5,0.75,62,D4,82,C,P6,49,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,179,106.5,108.0,1.5,60,C4,82,C,P6,50,theme_skeleton_anchor,high_pitch_sequence_match,Exact ordered pitch match to supplied MusicXML theme skeleton.,MUST_KEEP
+M6_W_Melody,180,106.5,108.0,1.5,72,C5,46,C,P6,,octave_doubling_layer,high_simultaneous_octave_pair,Simultaneous pitch exactly one octave above a lower melody event.,OPTIONAL_REDUCTION_CANDIDATE_AFTER_REVIEW
+M6_W_Melody,181,108.0,108.375,0.375,60,C4,68,CODA,CODA,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,182,108.375,108.75,0.375,60,C4,68,CODA,CODA,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,183,108.75,110.25,1.5,72,C5,68,CODA,CODA,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,184,110.25,110.625,0.375,69,A4,68,CODA,CODA,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,185,110.625,111.0,0.375,65,F4,68,CODA,CODA,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,186,111.0,112.5,1.5,67,G4,68,CODA,CODA,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,187,112.5,112.875,0.375,64,E4,68,CODA,CODA,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,188,112.875,113.25,0.375,60,C4,68,CODA,CODA,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,189,113.25,113.625,0.375,65,F4,68,CODA,CODA,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,190,113.625,113.8125,0.1875,67,G4,68,CODA,CODA,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,191,113.8125,114.0,0.1875,65,F4,68,CODA,CODA,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,192,114.0,114.75,0.75,64,E4,68,CODA,CODA,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,193,114.75,115.5,0.75,62,D4,68,CODA,CODA,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Melody,194,115.5,120.0,4.5,60,C4,68,CODA,CODA,,added_arrangement_event_unclassified,low,Not matched to the 51-note MusicXML skeleton; may be connector/fill/ornament.,MANUAL_REVIEW_ONLY
+M6_W_Chord_Accompaniment,0,0.75,1.5,0.75,60,C4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,1,0.75,1.5,0.75,64,E4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,2,0.75,1.5,0.75,67,G4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,3,1.5,3.0,1.5,64,E4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,4,1.5,3.0,1.5,67,G4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,5,1.5,3.0,1.5,71,B4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,6,3.0,3.75,0.75,60,C4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,7,3.0,3.75,0.75,64,E4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,8,3.0,3.75,0.75,67,G4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,9,3.75,5.25,1.5,64,E4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,10,3.75,5.25,1.5,67,G4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,11,3.75,5.25,1.5,71,B4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,12,5.25,6.0,0.75,60,C4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,13,5.25,6.0,0.75,64,E4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,14,5.25,6.0,0.75,67,G4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,15,6.0,7.5,1.5,64,E4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,16,6.0,7.5,1.5,67,G4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,17,6.0,7.5,1.5,71,B4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,18,7.5,8.25,0.75,62,D4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,19,7.5,8.25,0.75,65,F4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,20,7.5,8.25,0.75,69,A4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,21,8.25,9.75,1.5,55,G3,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,22,8.25,9.75,1.5,59,B3,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,23,8.25,9.75,1.5,62,D4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,24,9.75,10.5,0.75,62,D4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,25,9.75,10.5,0.75,65,F4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,26,9.75,10.5,0.75,69,A4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,27,10.5,12.0,1.5,55,G3,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,28,10.5,12.0,1.5,59,B3,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,29,10.5,12.0,1.5,62,D4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,30,12.0,12.75,0.75,62,D4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,31,12.0,12.75,0.75,65,F4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,32,12.0,12.75,0.75,69,A4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,33,12.75,14.25,1.5,55,G3,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,34,12.75,14.25,1.5,59,B3,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,35,12.75,14.25,1.5,62,D4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,36,12.75,14.25,1.5,65,F4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,37,14.25,16.5,2.25,55,G3,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,38,14.25,16.5,2.25,59,B3,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,39,14.25,16.5,2.25,62,D4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,40,14.25,16.5,2.25,65,F4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,41,16.5,18.0,1.5,60,C4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,42,16.5,18.0,1.5,64,E4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,43,16.5,18.0,1.5,67,G4,90,A,P1,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,44,18.0,18.75,0.75,60,C4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,45,18.0,18.75,0.75,64,E4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,46,18.0,18.75,0.75,67,G4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,47,18.0,18.75,0.75,70,A#4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,48,18.75,21.0,2.25,53,F3,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,49,18.75,21.0,2.25,57,A3,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,50,18.75,21.0,2.25,60,C4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,51,21.0,23.25,2.25,60,C4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,52,21.0,23.25,2.25,64,E4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,53,21.0,23.25,2.25,67,G4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,54,23.25,24.0,0.75,62,D4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,55,23.25,24.0,0.75,65,F4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,56,23.25,24.0,0.75,69,A4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,57,24.0,25.5,1.5,55,G3,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,58,24.0,25.5,1.5,59,B3,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,59,24.0,25.5,1.5,62,D4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,60,25.5,27.0,1.5,60,C4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,61,25.5,27.0,1.5,64,E4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,62,25.5,27.0,1.5,67,G4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,63,27.0,27.75,0.75,60,C4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,64,27.0,27.75,0.75,64,E4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,65,27.0,27.75,0.75,67,G4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,66,27.0,27.75,0.75,70,A#4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,67,27.75,30.0,2.25,53,F3,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,68,27.75,30.0,2.25,57,A3,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,69,27.75,30.0,2.25,60,C4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,70,30.0,32.25,2.25,60,C4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,71,30.0,32.25,2.25,64,E4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,72,30.0,32.25,2.25,67,G4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,73,32.25,33.0,0.75,62,D4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,74,32.25,33.0,0.75,65,F4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,75,32.25,33.0,0.75,69,A4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,76,33.0,33.75,0.75,64,E4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,77,33.0,33.75,0.75,67,G4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,78,33.0,33.75,0.75,71,B4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,79,33.75,34.5,0.75,55,G3,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,80,33.75,34.5,0.75,59,B3,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,81,33.75,34.5,0.75,62,D4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,82,33.75,34.5,0.75,65,F4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,83,34.5,35.25,0.75,60,C4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,84,34.5,35.25,0.75,64,E4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,85,34.5,35.25,0.75,67,G4,90,A,P2,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,86,36.75,37.421591,0.671591,60,C4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,87,36.75,37.421591,0.671591,64,E4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,88,36.75,37.421591,0.671591,67,G4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,89,37.5,38.921591,1.421591,64,E4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,90,37.5,38.921591,1.421591,67,G4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,91,37.5,38.921591,1.421591,71,B4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,92,39.0,39.671591,0.671591,60,C4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,93,39.0,39.671591,0.671591,64,E4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,94,39.0,39.671591,0.671591,67,G4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,95,39.75,41.171591,1.421591,64,E4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,96,39.75,41.171591,1.421591,67,G4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,97,39.75,41.171591,1.421591,71,B4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,98,41.25,41.921591,0.671591,60,C4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,99,41.25,41.921591,0.671591,64,E4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,100,41.25,41.921591,0.671591,67,G4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,101,42.0,43.421591,1.421591,64,E4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,102,42.0,43.421591,1.421591,67,G4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,103,42.0,43.421591,1.421591,71,B4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,104,43.5,44.171591,0.671591,62,D4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,105,43.5,44.171591,0.671591,65,F4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,106,43.5,44.171591,0.671591,69,A4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,107,44.25,45.671591,1.421591,55,G3,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,108,44.25,45.671591,1.421591,59,B3,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,109,44.25,45.671591,1.421591,62,D4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,110,45.75,46.421591,0.671591,62,D4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,111,45.75,46.421591,0.671591,65,F4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,112,45.75,46.421591,0.671591,69,A4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,113,46.5,47.921591,1.421591,55,G3,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,114,46.5,47.921591,1.421591,59,B3,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,115,46.5,47.921591,1.421591,62,D4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,116,48.0,48.671591,0.671591,62,D4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,117,48.0,48.671591,0.671591,65,F4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,118,48.0,48.671591,0.671591,69,A4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,119,48.75,50.171591,1.421591,55,G3,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,120,48.75,50.171591,1.421591,59,B3,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,121,48.75,50.171591,1.421591,62,D4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,122,48.75,50.171591,1.421591,65,F4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,123,50.25,52.421591,2.171591,55,G3,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,124,50.25,52.421591,2.171591,59,B3,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,125,50.25,52.421591,2.171591,62,D4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,126,50.25,52.421591,2.171591,65,F4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,127,52.5,53.921591,1.421591,60,C4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,128,52.5,53.921591,1.421591,64,E4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,129,52.5,53.921591,1.421591,67,G4,78,B,P3,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,130,54.0,54.671591,0.671591,60,C4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,131,54.0,54.671591,0.671591,64,E4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,132,54.0,54.671591,0.671591,67,G4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,133,54.0,54.671591,0.671591,70,A#4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,134,54.75,56.921591,2.171591,53,F3,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,135,54.75,56.921591,2.171591,57,A3,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,136,54.75,56.921591,2.171591,60,C4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,137,57.0,59.171591,2.171591,60,C4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,138,57.0,59.171591,2.171591,64,E4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,139,57.0,59.171591,2.171591,67,G4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,140,59.25,59.921591,0.671591,62,D4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,141,59.25,59.921591,0.671591,65,F4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,142,59.25,59.921591,0.671591,69,A4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,143,60.0,61.421591,1.421591,55,G3,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,144,60.0,61.421591,1.421591,59,B3,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,145,60.0,61.421591,1.421591,62,D4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,146,61.5,62.921591,1.421591,60,C4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,147,61.5,62.921591,1.421591,64,E4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,148,61.5,62.921591,1.421591,67,G4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,149,63.0,63.671591,0.671591,60,C4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,150,63.0,63.671591,0.671591,64,E4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,151,63.0,63.671591,0.671591,67,G4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,152,63.0,63.671591,0.671591,70,A#4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,153,63.75,65.921591,2.171591,53,F3,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,154,63.75,65.921591,2.171591,57,A3,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,155,63.75,65.921591,2.171591,60,C4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,156,66.0,68.171591,2.171591,60,C4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,157,66.0,68.171591,2.171591,64,E4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,158,66.0,68.171591,2.171591,67,G4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,159,68.25,68.921591,0.671591,62,D4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,160,68.25,68.921591,0.671591,65,F4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,161,68.25,68.921591,0.671591,69,A4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,162,69.0,69.671591,0.671591,64,E4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,163,69.0,69.671591,0.671591,67,G4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,164,69.0,69.671591,0.671591,71,B4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,165,69.75,70.421591,0.671591,55,G3,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,166,69.75,70.421591,0.671591,59,B3,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,167,69.75,70.421591,0.671591,62,D4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,168,69.75,70.421591,0.671591,65,F4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,169,70.5,71.348864,0.848864,60,C4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,170,70.5,71.348864,0.848864,64,E4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,171,70.5,71.348864,0.848864,67,G4,78,B,P4,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,172,72.75,73.5,0.75,60,C4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,173,72.75,73.5,0.75,64,E4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,174,72.75,73.5,0.75,67,G4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,175,73.5,75.0,1.5,64,E4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,176,73.5,75.0,1.5,67,G4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,177,73.5,75.0,1.5,71,B4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,178,75.0,75.75,0.75,60,C4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,179,75.0,75.75,0.75,64,E4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,180,75.0,75.75,0.75,67,G4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,181,75.75,77.25,1.5,64,E4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,182,75.75,77.25,1.5,67,G4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,183,75.75,77.25,1.5,71,B4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,184,77.25,78.0,0.75,60,C4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,185,77.25,78.0,0.75,64,E4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,186,77.25,78.0,0.75,67,G4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,187,78.0,79.5,1.5,64,E4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,188,78.0,79.5,1.5,67,G4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,189,78.0,79.5,1.5,71,B4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,190,79.5,80.25,0.75,62,D4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,191,79.5,80.25,0.75,65,F4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,192,79.5,80.25,0.75,69,A4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,193,80.25,81.75,1.5,55,G3,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,194,80.25,81.75,1.5,59,B3,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,195,80.25,81.75,1.5,62,D4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,196,81.75,82.5,0.75,62,D4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,197,81.75,82.5,0.75,65,F4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,198,81.75,82.5,0.75,69,A4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,199,82.5,84.0,1.5,55,G3,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,200,82.5,84.0,1.5,59,B3,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,201,82.5,84.0,1.5,62,D4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,202,84.0,84.75,0.75,62,D4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,203,84.0,84.75,0.75,65,F4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,204,84.0,84.75,0.75,69,A4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,205,84.75,86.25,1.5,55,G3,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,206,84.75,86.25,1.5,59,B3,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,207,84.75,86.25,1.5,62,D4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,208,84.75,86.25,1.5,65,F4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,209,86.25,88.5,2.25,55,G3,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,210,86.25,88.5,2.25,59,B3,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,211,86.25,88.5,2.25,62,D4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,212,86.25,88.5,2.25,65,F4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,213,88.5,90.0,1.5,60,C4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,214,88.5,90.0,1.5,64,E4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,215,88.5,90.0,1.5,67,G4,82,C,P5,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,216,90.0,90.75,0.75,60,C4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,217,90.0,90.75,0.75,64,E4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,218,90.0,90.75,0.75,67,G4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,219,90.0,90.75,0.75,70,A#4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,220,90.75,93.0,2.25,53,F3,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,221,90.75,93.0,2.25,57,A3,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,222,90.75,93.0,2.25,60,C4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,223,93.0,95.25,2.25,60,C4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,224,93.0,95.25,2.25,64,E4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,225,93.0,95.25,2.25,67,G4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,226,95.25,96.0,0.75,62,D4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,227,95.25,96.0,0.75,65,F4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,228,95.25,96.0,0.75,69,A4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,229,96.0,97.5,1.5,55,G3,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,230,96.0,97.5,1.5,59,B3,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,231,96.0,97.5,1.5,62,D4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,232,97.5,99.0,1.5,60,C4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,233,97.5,99.0,1.5,64,E4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,234,97.5,99.0,1.5,67,G4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,235,99.0,99.75,0.75,60,C4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,236,99.0,99.75,0.75,64,E4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,237,99.0,99.75,0.75,67,G4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,238,99.0,99.75,0.75,70,A#4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,239,99.75,102.0,2.25,53,F3,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,240,99.75,102.0,2.25,57,A3,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,241,99.75,102.0,2.25,60,C4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,242,102.0,104.25,2.25,60,C4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,243,102.0,104.25,2.25,64,E4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,244,102.0,104.25,2.25,67,G4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,245,104.25,105.0,0.75,62,D4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,246,104.25,105.0,0.75,65,F4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,247,104.25,105.0,0.75,69,A4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,248,105.0,105.75,0.75,64,E4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,249,105.0,105.75,0.75,67,G4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,250,105.0,105.75,0.75,71,B4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,251,105.75,106.5,0.75,55,G3,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,252,105.75,106.5,0.75,59,B3,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,253,105.75,106.5,0.75,62,D4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,254,105.75,106.5,0.75,65,F4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,255,106.5,107.25,0.75,60,C4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,256,106.5,107.25,0.75,64,E4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,257,106.5,107.25,0.75,67,G4,82,C,P6,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,258,108.0,108.75,0.75,60,C4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,259,108.0,108.75,0.75,64,E4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,260,108.0,108.75,0.75,67,G4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,261,108.0,108.75,0.75,70,A#4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,262,108.75,111.0,2.25,53,F3,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,263,108.75,111.0,2.25,57,A3,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,264,108.75,111.0,2.25,60,C4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,265,111.0,113.25,2.25,60,C4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,266,111.0,113.25,2.25,64,E4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,267,111.0,113.25,2.25,67,G4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,268,113.25,114.0,0.75,62,D4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,269,113.25,114.0,0.75,65,F4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,270,113.25,114.0,0.75,69,A4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,271,114.0,114.75,0.75,64,E4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,272,114.0,114.75,0.75,67,G4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,273,114.0,114.75,0.75,71,B4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,274,114.75,115.5,0.75,55,G3,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,275,114.75,115.5,0.75,59,B3,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,276,114.75,115.5,0.75,62,D4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,277,114.75,115.5,0.75,65,F4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,278,115.5,116.25,0.75,60,C4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,279,115.5,116.25,0.75,64,E4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Chord_Accompaniment,280,115.5,116.25,0.75,67,G4,68,CODA,CODA,,harmonic_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,0,72.75,73.5,0.75,48,C3,50,C,P5,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,1,73.5,74.301136,0.801136,52,E3,50,C,P5,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,2,75.0,75.75,0.75,48,C3,50,C,P5,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,3,75.75,76.551136,0.801136,52,E3,50,C,P5,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,4,77.25,78.0,0.75,48,C3,50,C,P5,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,5,78.0,78.801136,0.801136,52,E3,50,C,P5,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,6,79.5,80.25,0.75,50,D3,50,C,P5,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,7,80.25,81.051136,0.801136,43,G2,50,C,P5,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,8,81.75,82.5,0.75,50,D3,50,C,P5,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,9,82.5,83.301136,0.801136,43,G2,50,C,P5,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,10,84.0,84.75,0.75,50,D3,50,C,P5,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,11,84.75,85.551136,0.801136,43,G2,50,C,P5,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,12,86.25,87.051136,0.801136,43,G2,50,C,P5,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,13,88.5,89.301136,0.801136,48,C3,50,C,P5,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,14,90.0,90.75,0.75,48,C3,50,C,P6,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,15,90.75,91.551136,0.801136,41,F2,50,C,P6,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,16,93.0,93.801136,0.801136,48,C3,50,C,P6,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,17,95.25,96.0,0.75,50,D3,50,C,P6,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,18,96.0,96.801136,0.801136,43,G2,50,C,P6,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,19,97.5,98.301136,0.801136,48,C3,50,C,P6,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,20,99.0,99.75,0.75,48,C3,50,C,P6,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,21,99.75,100.551136,0.801136,41,F2,50,C,P6,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,22,102.0,102.801136,0.801136,48,C3,50,C,P6,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,23,104.25,105.0,0.75,50,D3,50,C,P6,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,24,105.0,105.75,0.75,52,E3,50,C,P6,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,25,105.75,106.5,0.75,43,G2,50,C,P6,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
+M6_W_Bass_Support,26,106.5,107.25,0.75,48,C3,50,C,P6,,bass_support,medium,Track identity from MIDI instrument name; exact harmonic role not score-verified.,PROTECT_BY_DEFAULT
