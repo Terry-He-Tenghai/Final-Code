@@ -1,0 +1,11 @@
+{
+  "lights_out_session_s": 1920.1704497910105,
+  "stable_n2_latency_s": null,
+  "first_raw_n2_latency_s": null,
+  "endpoint_epochs": 4,
+  "visit_evaluable": true,
+  "right_censored": true,
+  "observed_after_lights_out_s": 98.30835912504699,
+  "source": "raw_stage_unbiased_not_acoustic_state",
+  "provisional_model_endpoint": true
+}

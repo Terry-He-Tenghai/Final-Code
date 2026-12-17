@@ -1,7 +1,3 @@
-# Participant recordings, classifications, and experiment outputs stay local.
-/Experiment result for EEG test/
-**/data/replay/
-
 # Local environment and generated files.
 .DS_Store
 __pycache__/

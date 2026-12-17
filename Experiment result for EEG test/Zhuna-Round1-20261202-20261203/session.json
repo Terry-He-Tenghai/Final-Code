@@ -1,0 +1,467 @@
+{
+  "running": false,
+  "id": "9e64b2a165a9483dac8c72237e9199c0",
+  "stage": "UNKNOWN",
+  "confirmed": false,
+  "reason": "online_stopped",
+  "config": {
+    "somno": {
+      "enabled": true,
+      "condition": "realtime",
+      "fixed_scope": "pad_only",
+      "post_n2": "fixed",
+      "frontal_columns": [],
+      "require_full_gates": false,
+      "enter_epochs": 2,
+      "exit_epochs": 3,
+      "endpoint_epochs": 4,
+      "melody_octave": 4,
+      "melody_level": 0.18,
+      "pad_level": 0.7,
+      "noise_level": 0.12,
+      "bass_level": 0.0,
+      "lfo_hz": 0.12,
+      "up_tau_s": 30.0,
+      "down_tau_s": 6.0,
+      "max_slew_per_s": 0.05,
+      "eog_ptp_uv": 150.0,
+      "frontal_rms_uv": 30.0,
+      "eeg_ptp_uv": 500.0,
+      "flat_variance_uv2": 0.5,
+      "safe_gain_fraction": 0.25,
+      "sham_source_session": null,
+      "sound_pressure_dba": null,
+      "kss": null,
+      "previous_sleep_hours": null
+    },
+    "participant": "P003",
+    "condition": "baseline",
+    "mode": "live",
+    "input_profile": "eeg_only",
+    "classification_engine": "yasa_rolling",
+    "online_eeg_column": 0,
+    "online_eog_column": 0,
+    "online_options": {
+      "eeg_peak_to_peak_uv": 1000.0,
+      "eog_peak_to_peak_uv": 1500.0,
+      "amplitude_gate": false,
+      "temporal_context": "causal_session",
+      "transient_exceedance_s": 1.0,
+      "switch_epochs": 2,
+      "fast_switch_probability": 0.85,
+      "hold_s": 60.0
+    },
+    "eeg_position": "Fp1,Fp2,C3,C4",
+    "eeg_reference": "REF",
+    "protocol_version": "somnosync-music-v1",
+    "period": 1,
+    "sequence": "ABC",
+    "sound_pressure_dba": null,
+    "duration_s": 2880,
+    "window_s": 30.0,
+    "step_s": 1.0,
+    "vote_s": 30.0,
+    "minimum_votes": 3,
+    "vote_fraction": 0.7,
+    "stale_s": 2.0,
+    "raw_full_scale_uv": 187500.0,
+    "mains_notch_hz": 50,
+    "invalid_fade_s": 2.0,
+    "ramp_s": 30.0,
+    "master_gain": 0.005,
+    "sound_control": "stage_delta",
+    "sound_protocol": "custom",
+    "delta_scale_uv": 50.0,
+    "delta_playout_s": 0.1,
+    "cutoff_w_hz": 2500.0,
+    "cutoff_n1_hz": 1200.0,
+    "cutoff_n2_hz": 600.0,
+    "cutoff_n3_hz": 400.0,
+    "cutoff_rem_hz": 400.0,
+    "sham_decay_s": 600.0,
+    "template_id": null,
+    "osc_enabled": false,
+    "osc_host": "127.0.0.1",
+    "osc_port": 9000,
+    "eog_montage": "Bilateral periocular skin below outer canthi; separate channels with shared reference",
+    "eog_reference": "",
+    "eog_correlation_mode": "either",
+    "thresholds": {
+      "imu_enmo_g": 0.08,
+      "emg_rms_uv": 30.0,
+      "eeg_peak_to_peak_uv": 500.0,
+      "eog_peak_to_peak_uv": 1000.0,
+      "sem_rms_uv": 5.0,
+      "sem_correlation": -0.3,
+      "alpha_fraction": 0.3,
+      "theta_fraction": 0.25,
+      "spindle_ratio": 3.0,
+      "slow_wave_fraction": 0.2,
+      "slow_wave_ptp_uv": 75.0
+    }
+  },
+  "template": null,
+  "features": null,
+  "scope": "rolling_online_unvalidated",
+  "raw_complete": true,
+  "required_modalities": [
+    "eeg"
+  ],
+  "software_release": "somnosync-music-20261120",
+  "quality": {
+    "scope": "online_epoch",
+    "passed": true,
+    "window_end_s": 2852.417298628716,
+    "streams": {
+      "eeg": {
+        "raw_ptp_uv": [
+          1419.9609375
+        ],
+        "raw_median_uv": [
+          -32967.08984375
+        ],
+        "near_rail_count": [
+          0
+        ],
+        "raw_std_uv": [
+          381.25183852444627
+        ],
+        "filtered_ptp_uv": [
+          760.1568324607147
+        ],
+        "filtered_rms_uv": [
+          69.45697996209935
+        ],
+        "amplitude_limit_uv": 1000.0,
+        "robust_98_ptp_uv": [
+          463.58196211599056
+        ],
+        "exceedance_s": [
+          0.11
+        ],
+        "source_column": 0,
+        "near_rail_fraction": [
+          0.0
+        ]
+      }
+    },
+    "raw_preserved": true,
+    "analysis_band_hz": [
+      0.4,
+      30
+    ]
+  },
+  "capabilities": {
+    "wrist_motion_veto": false,
+    "motion_evidence": "not_available",
+    "raw_rail_check": true,
+    "amplitude_domain": "filtered_analysis_band",
+    "clinical_staging": false
+  },
+  "clock": {
+    "domain": "receiver_lsl",
+    "lsl_origin_s": 752426.068017791,
+    "correction": "sender_timestamp + inlet.time_correction() - lsl_origin_s",
+    "resampling_after_clock_correction": true
+  },
+  "stream_health": {
+    "eeg": {
+      "state": "fresh",
+      "received": true,
+      "receipt_age_s": 0.012683125038165599,
+      "sample_age_s": 0.044797616777941585
+    }
+  },
+  "lsl_inputs": {
+    "names": {
+      "eeg": "SleepEEG"
+    },
+    "source_ids": {
+      "eeg": "sleep-protocol-9e64b2a165a9483dac8c72237e9199c0-eeg"
+    },
+    "board_publishes_to_lsl": true,
+    "board": {
+      "channels": 16,
+      "eeg_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "eog_indices": [],
+      "emg_indices": [],
+      "index_base": 0,
+      "sample_rate_hz": 250,
+      "gain": 24,
+      "reference_mode": "shared_SRB2",
+      "board_ip": "192.168.4.1"
+    }
+  },
+  "classification": {
+    "status": "online_stopped",
+    "stage": "UNKNOWN",
+    "valid": false,
+    "processing": false,
+    "result_age_s": 27.56937983026728,
+    "holding": false,
+    "stable_source_end_s": 2822.417298628716,
+    "held_result_age_s": null,
+    "raw_stage": "UNKNOWN",
+    "prediction_count": 94,
+    "class_counts": {
+      "W": 69,
+      "N1": 0,
+      "N2": 23,
+      "N3": 1,
+      "REM": 1
+    },
+    "pending_stage": "N2",
+    "pending_epochs": 1,
+    "online_options": {
+      "eeg_peak_to_peak_uv": 1000.0,
+      "eog_peak_to_peak_uv": 1500.0,
+      "amplitude_gate": false,
+      "temporal_context": "causal_session",
+      "transient_exceedance_s": 1.0,
+      "switch_epochs": 2,
+      "fast_switch_probability": 0.85,
+      "hold_s": 60.0
+    },
+    "warmup_remaining_s": 0,
+    "minimum_context_s": 60,
+    "recommended_context_s": 300,
+    "history_limit_s": 600,
+    "epoch_s": 30,
+    "last_result": {
+      "start_s": 2822.417298628716,
+      "end_s": 2852.417298628716,
+      "context_start_s": 2252.417298628716,
+      "context_s": 600,
+      "stage": "N2",
+      "probabilities": {
+        "W": 0.3017970131240812,
+        "N1": 0.0834403563591129,
+        "N2": 0.4091299282840156,
+        "N3": 0.024109662235889083,
+        "REM": 0.1815230399969012
+      },
+      "confidence": 0.4091299282840156,
+      "quality": {
+        "passed": true,
+        "accepted_for_model": true,
+        "streams": {
+          "eeg": {
+            "raw_ptp_uv": 1419.9609375,
+            "raw_median_uv": -32967.08984375,
+            "near_rail_count": 0,
+            "raw_std_uv": 381.25183852444627,
+            "filtered_ptp_uv": 760.1568324607147,
+            "filtered_rms_uv": 69.45697996209935,
+            "amplitude_limit_uv": 1000.0,
+            "robust_98_ptp_uv": 463.58196211599056,
+            "exceedance_s": 0.11
+          }
+        },
+        "reason": "",
+        "blocking": null,
+        "warnings": []
+      },
+      "review_required": true,
+      "review_reasons": [
+        "rolling_online_unvalidated",
+        "planned_timeline_approximation",
+        "low_confidence",
+        "transient_amplitude_in_context",
+        "amplitude_exceeded_logged_only",
+        "montage_domain_shift"
+      ],
+      "provisional": true,
+      "past_samples_only": true,
+      "audio_control": false,
+      "amplitude_gate_enabled": false,
+      "model_input_accepted": true,
+      "selected_signals": [
+        {
+          "name": "EEG_column_0",
+          "modality": "eeg",
+          "rate_hz": 250.0
+        }
+      ],
+      "eeg_position": "Fp1,Fp2,C3,C4",
+      "eeg_reference": "REF",
+      "reason": "online_prediction",
+      "warmup_remaining_s": 0,
+      "inference_method": "causal_session_planned_timeline_v1",
+      "normalization_epochs": 95,
+      "feature_history_start_s": 2.417299,
+      "recording_origin_s": 2.4172986287157983,
+      "planned_duration_s": 2880,
+      "time_hour": 0.7833333611488342,
+      "time_norm": 0.9894737005233765,
+      "model": {
+        "name": "clf_eeg_lgb_0.5.0.joblib",
+        "sha256": "330c1afdc86396e0b6d9f1294d4c4796beb5f7e7cd38be424c10feae98867e31",
+        "source": "https://github.com/raphaelvallat/yasa/tree/v0.7.0/src/yasa/classifiers",
+        "training": "YASA public pretrained model; not trained on customer recordings",
+        "load_warnings": [
+          "Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.7.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations"
+        ],
+        "online_feature_method": "causal_session_planned_timeline_v1",
+        "weights_modified": false,
+        "timeline_is_approximation": true
+      },
+      "context_warning_epochs": 4,
+      "processing_s": 0.10659412498353049,
+      "session_id": "9e64b2a165a9483dac8c72237e9199c0",
+      "raw_stage": "N2",
+      "stable_stage": "W",
+      "stability_reason": "pending_switch",
+      "stable_source_end_s": 2822.417298628716,
+      "pending_stage": "N2",
+      "pending_epochs": 1,
+      "stable_is_held": false
+    },
+    "scope": "rolling_online_unvalidated",
+    "audio_control": false
+  },
+  "delta_control": {
+    "version": "causal-delta-low-latency-20261030",
+    "valid": false,
+    "delta_uv": 11.2507990082019,
+    "envelope": 0.6885174662213704,
+    "source_time_s": 2879.886678458983,
+    "playout_delay_s": 0.1,
+    "warmup_s": 10.0,
+    "effective_delay_s": 0.09999999999990905,
+    "sample_age_s": 0.044805201003327966,
+    "sampling_mode": "past_interpolation",
+    "buffer_limited": false,
+    "timing_scope": "host_timestamp_to_control_not_ADC_to_ear",
+    "scale_uv": 50.0,
+    "band_hz": [
+      0.5,
+      4
+    ],
+    "phase_locked": false,
+    "source_age_limit_s": 0.25,
+    "reason": "delta_stopped"
+  },
+  "somno": {
+    "phase": "running",
+    "calibration": {
+      "status": "personalized",
+      "median_atr": -0.272815532676548,
+      "mad_atr": 0.4881623367186148,
+      "robust_scale": 0.7237494804190183,
+      "valid_closed_eye_seconds": 117.7,
+      "valid_fraction": 0.9808333333333333,
+      "minimum_fraction": 0.7,
+      "delta_scale_uv": 65.38644913982328,
+      "reason": null,
+      "structure": "60s_open_120s_closed",
+      "frozen_after_calibration": true
+    },
+    "lights_out_session_s": 194.76522079203278,
+    "elapsed_from_lights_out_s": 2685.2214576669503,
+    "a_eeg": 0.2757828895092065,
+    "a_audio": 0.18859227110415103,
+    "applied_a_audio": 0.168279338522134,
+    "last_feature": {
+      "clean": true,
+      "reasons": [],
+      "atr": -0.9715792268019643,
+      "alpha_power_uv2": 11.710322799935064,
+      "theta_power_uv2": 30.940005511592034,
+      "eeg_ptp_uv": 241.5050197995244,
+      "frontal_rms_uv": [],
+      "eog_ptp_uv": [],
+      "delta_mad_uv": 10.104670646007715,
+      "window_start_s": 2874.978325625416,
+      "window_end_s": 2878.966673254501
+    },
+    "acoustic_stage": "W",
+    "gate_capabilities": {
+      "bilateral_eog": false,
+      "frontal_high_frequency": false
+    },
+    "exit_count": 0,
+    "first_raw_n2_latency_s": 17.65207783668302,
+    "stable_n2_latency_s": 887.652077836683,
+    "endpoint_epochs": 4,
+    "condition": "realtime",
+    "emergency_latched": false
+  },
+  "elapsed_s": 2880.046370874974,
+  "control": {
+    "stage": "W",
+    "stage_code": 0,
+    "cutoff_hz": 2490.3997646102666,
+    "master_gain": 0.0,
+    "target_master_gain": 0.0,
+    "target_cutoff_hz": 2500.0,
+    "envelope": 1.0,
+    "filter_bypass": false,
+    "veto": false,
+    "control_source": "somnosync_realtime",
+    "phase_locked": false,
+    "delta_uv": 11.2507990082019,
+    "delta_valid": true,
+    "modulation_active": false,
+    "music": {
+      "a_audio": 0.168279338522134,
+      "pad_mode": 0,
+      "pad_envelope": 0.75,
+      "melody_level": 0.17999999999999897,
+      "pad_level": 0.7,
+      "noise_level": 0.12,
+      "bass_level": 0.0,
+      "elapsed_s": 2685.2214576669503,
+      "condition_code": 2,
+      "phase_code": 2,
+      "lfo_hz": 0.12,
+      "melody_octave": 4
+    },
+    "audio_signal_valid": false,
+    "audio_classification_valid": false,
+    "modulation_eligible": false
+  },
+  "sequence": 49233,
+  "streams": {
+    "eeg": {
+      "last_sample_s": 2880.001573258196,
+      "sample_rate_hz": 250.0,
+      "channels": 4,
+      "clock_correction_s": -4.9479538574814796e-05,
+      "source_id": "sleep-protocol-9e64b2a165a9483dac8c72237e9199c0-eeg"
+    }
+  },
+  "ended_at_s": 1796233323.704103,
+  "end_reason": "duration_complete",
+  "close_errors": [],
+  "adapter_cleanup_errors": [
+    {
+      "adapter": "lsl-eeg",
+      "type": "ValueError",
+      "message": "No active protocol session",
+      "input": {
+        "modality": "eeg",
+        "requested_name": "SleepEEG",
+        "requested_source_id": "sleep-protocol-9e64b2a165a9483dac8c72237e9199c0-eeg",
+        "matched_count": 1,
+        "observed": {
+          "stream_name": "SleepEEG",
+          "source_id": "sleep-protocol-9e64b2a165a9483dac8c72237e9199c0-eeg",
+          "stream_type": "EEG",
+          "sample_rate_hz": 250.0,
+          "channels": 4,
+          "units": [
+            "uV",
+            "uV",
+            "uV",
+            "uV"
+          ]
+        }
+      }
+    }
+  ]
+}

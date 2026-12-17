@@ -1,0 +1,13 @@
+{
+  "status": "personalized",
+  "median_atr": 0.2902744482914865,
+  "mad_atr": 0.3727428360447311,
+  "robust_scale": 0.5526285287199183,
+  "valid_closed_eye_seconds": 117.6,
+  "valid_fraction": 0.98,
+  "minimum_fraction": 0.7,
+  "delta_scale_uv": 100.0,
+  "reason": null,
+  "structure": "60s_open_120s_closed",
+  "frozen_after_calibration": true
+}
